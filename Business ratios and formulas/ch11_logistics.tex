@@ -1,0 +1,291 @@
+\chapter{Measurements for the Logistics Department}
+
+Logistics metrics govern the planning, execution, and control of material flows from raw material procurement through to customer delivery. They address inventory management, supplier performance, procurement efficiency, and distribution effectiveness—the physical backbone of the supply chain.
+
+% ────────────────────────────────────────────────────────────
+
+\begin{ratiobox}{Production Schedule Accuracy}
+\formulalabel
+\[\begin{aligned}
+\text{Schedule Accuracy} &= \frac{\text{Units Produced to Schedule (Right Item, Qty, \& Time)}}{\text{Total Units Scheduled for Production}} \\[4pt]
+                         &\times 100\%
+\end{aligned}\]
+\deflabel Measures the degree to which the actual production output matches the planned production schedule across all dimensions—quantity, timing, and item—reflecting the reliability of manufacturing execution and planning processes.
+\intlabel Schedule accuracy above 95\% enables predictable supply chain operations, stable procurement, and reliable customer delivery commitments. Persistent shortfalls indicate planning, material availability, or capacity constraint issues.
+\end{ratiobox}
+
+\begin{ratiobox}{Economic Order Quantity (EOQ)}
+\formulalabel
+\[
+Q^* = \sqrt{\frac{2DS}{H}}
+\]
+where $D$ = annual demand (units), $S$ = cost per order (ordering/setup cost), $H$ = annual holding cost per unit.
+\deflabel EOQ is the optimal order quantity that minimises the total cost of inventory management by balancing ordering costs (which decline with larger orders) against holding costs (which rise with larger orders).
+\intlabel The EOQ model provides a mathematically optimal baseline order quantity. In practice, it is adjusted for quantity discounts, lead time variability, minimum order quantities, and service level requirements.
+\end{ratiobox}
+
+\begin{ratiobox}{Number of Orders to Place in a Period}
+\formulalabel
+\[
+N = \frac{D}{Q^*}
+\]
+where $D$ is annual demand and $Q^*$ is the Economic Order Quantity.
+\deflabel Derived directly from the EOQ model, this calculation determines the optimal number of purchase or production orders to place during a period to minimise total inventory costs.
+\intlabel This metric rationalises order frequency, reducing excessive order placement (which inflates ordering costs) or infrequent ordering (which inflates holding costs). It feeds directly into procurement planning calendars.
+\end{ratiobox}
+
+\begin{ratiobox}{Economic Production Run Size}
+\formulalabel
+\[
+Q_p = \sqrt{\frac{2DS}{H} \cdot \frac{p}{p - d}}
+\]
+where $p$ = production rate (units/day), $d$ = demand rate (units/day), and $S$ now represents setup cost.
+\deflabel An extension of the EOQ model for internal manufacturing, this formula determines the optimal production run length that minimises the combined cost of production setups and finished goods holding costs.
+\intlabel Optimal production run sizes balance setup cost amortisation (favouring long runs) against inventory carrying costs (favouring short runs). It is a foundational input to production scheduling and lean manufacturing batch-size analysis.
+\end{ratiobox}
+
+\begin{ratiobox}{Raw Material Inventory Turns}
+\formulalabel
+\[
+\text{Raw Material Turns} = \frac{\text{Raw Materials Consumed (at cost)}}{\text{Average Raw Material Inventory}}
+\]
+\deflabel Measures how many times per period the raw material inventory stock is consumed and replenished, indicating the efficiency of raw material procurement and storage relative to production consumption rates.
+\intlabel Higher raw material turns reduce storage costs and the risk of material obsolescence or deterioration. Low turns signal excess safety stock, inaccurate demand forecasting, or poor supplier reliability requiring protective over-stocking.
+\end{ratiobox}
+
+\begin{ratiobox}{Raw Material Content}
+\formulalabel
+\[
+\text{Raw Material Content} = \frac{\text{Raw Material Cost}}{\text{Total Product Manufacturing Cost}} \times 100\%
+\]
+\deflabel Expresses raw material cost as a proportion of total product cost, indicating the relative importance of material inputs versus labour and overhead in the product's cost structure.
+\intlabel High raw material content (above 60--70\%) indicates material-intensive production where commodity price management and supplier negotiation are critical cost levers. It also highlights exposure to raw material price volatility.
+\end{ratiobox}
+
+\begin{ratiobox}{Finished Goods Inventory Turns}
+\formulalabel
+\[
+\text{FG Inventory Turns} = \frac{\text{Cost of Goods Sold}}{\text{Average Finished Goods Inventory}}
+\]
+\deflabel Measures how rapidly finished product inventory is sold and replenished, reflecting the alignment between production volumes and customer demand, and the efficiency of finished goods inventory management.
+\intlabel High turns indicate lean finished goods inventory and strong demand pull. Very high turns may signal stockout risk; very low turns indicate over-production or weak demand, increasing carrying costs and obsolescence risk.
+\end{ratiobox}
+
+\begin{ratiobox}{Obsolete Inventory Percentage}
+\formulalabel
+\[
+\text{Obsolete Inventory \%} = \frac{\text{Value of Obsolete or Slow-Moving Inventory}}{\text{Total Inventory Value}} \times 100\%
+\]
+\deflabel Tracks the proportion of total inventory value that has become obsolete (superseded, past shelf-life, or otherwise unsaleable at full value), representing a direct write-down risk to the balance sheet.
+\intlabel A rising obsolete inventory percentage signals poor demand forecasting, excessive safety stocks, or slow reaction to product transitions. Regular obsolescence reviews and write-off discipline are essential for accurate inventory valuation.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Inventory \textgreater{} XX Days Old}
+\formulalabel
+\[
+\text{Aged Inventory \%} = \frac{\text{Inventory Items Not Consumed or Sold in }>XX \text{ Days}}{\text{Total Inventory Items or Value}} \times 100\%
+\]
+\deflabel An inventory ageing metric analogous to AR ageing, tracking the proportion of inventory that has remained in stock beyond a defined threshold (e.g., 90, 180, or 365 days) without being consumed or sold.
+\intlabel Rising aged inventory percentages indicate demand forecasting failures, over-purchasing, or product obsolescence risk. Targeted markdown, redeployment, or write-off of aged stock prevents carrying costs and balance sheet distortion.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Returnable Inventory}
+\formulalabel
+\[
+\text{Returnable Inventory \%} = \frac{\text{Inventory Items Eligible for Supplier Return or Credit}}{\text{Total Inventory Items}} \times 100\%
+\]
+\deflabel Measures the proportion of inventory that can be returned to suppliers for credit or refund, reducing net inventory write-off exposure. Return privileges are typically negotiated as part of supplier agreements for seasonal or fast-changing product lines.
+\intlabel A higher percentage reduces the financial risk of over-purchasing and product transitions. Supply agreements should maximise return provisions for items with high demand uncertainty or short product life cycles.
+\end{ratiobox}
+
+\begin{ratiobox}{Excess Inventory Index}
+\formulalabel
+\[
+\text{Excess Inventory Index} = \frac{\text{Actual Inventory} - \text{Target or Required Inventory}}{\text{Target or Required Inventory}}
+\]
+\deflabel Quantifies the degree of inventory over-stocking by comparing actual inventory levels to the amount theoretically required to support operations at planned service levels, expressed as a ratio to the required level.
+\intlabel A positive excess inventory index indicates over-stocking; a negative index signals under-stocking and potential service risk. The index focuses management attention on the magnitude of inventory misalignment relative to actual operational needs.
+\end{ratiobox}
+
+\begin{ratiobox}{Inventory Accuracy}
+\formulalabel
+\[
+\text{Inventory Accuracy} = \frac{\text{Inventory Count Matches (within tolerance)}}{\text{Total Count Items Verified}} \times 100\%
+\]
+\deflabel Measures agreement between physical inventory counts and system records, determining how reliably the ERP or WMS accurately reflects actual stock on hand in terms of quantity, location, and condition.
+\intlabel Inventory accuracy below 95\% compromises production planning, purchasing decisions, and financial reporting. Cycle counting programmes (continuous partial counts) maintain high accuracy more effectively than infrequent full physical inventories.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Certified Suppliers}
+\formulalabel
+\[
+\text{Certified Suppliers \%} = \frac{\text{Suppliers Meeting Certification Standards}}{\text{Total Active Suppliers}} \times 100\%
+\]
+\deflabel Tracks the proportion of the supplier base that has achieved formal certification status—meeting defined quality, delivery, environmental, or ethical standards—indicating the maturity and reliability of the supply base.
+\intlabel A high certified supplier percentage enables reduced incoming inspection, preferred partnership arrangements, and supply chain risk reduction. Supplier development programmes accelerate certification for strategic suppliers.
+\end{ratiobox}
+
+\begin{ratiobox}{Electronic Data Interchange Supplier Percentage}
+\formulalabel
+\[
+\text{EDI Supplier \%} = \frac{\text{Suppliers Transacting via EDI or Electronic Data Exchange}}{\text{Total Active Suppliers}} \times 100\%
+\]
+\deflabel Measures the proportion of suppliers that exchange procurement documents (purchase orders, advance shipping notices, invoices) electronically via EDI or API integration, reducing manual processing costs and cycle times.
+\intlabel High EDI adoption reduces order processing time, lowers transaction costs, minimises data entry errors, and enables real-time supply chain visibility. Targeting 80\%+ EDI adoption for strategic suppliers is a best-practice benchmark.
+\end{ratiobox}
+
+\begin{ratiobox}{Distribution Turnover}
+\formulalabel
+\[
+\text{Distribution Turnover} = \frac{\text{Net Sales}}{\text{Average Distribution Assets}}
+\]
+(Distribution assets include warehouses, vehicles, and handling equipment.)
+\deflabel Analogous to asset turnover but focused on the distribution network, this ratio measures the revenue generated per dollar of distribution infrastructure invested, indicating the productivity of logistics assets.
+\intlabel Higher distribution turnover reflects better capacity utilisation and network efficiency. A declining ratio may signal network over-build, falling throughput, or rising asset costs that are not matched by revenue growth.
+\end{ratiobox}
+
+\begin{ratiobox}{Supplier Fill Rate}
+\formulalabel
+\[
+\text{Supplier Fill Rate} = \frac{\text{Purchase Orders Filled Completely and on Time}}{\text{Total Purchase Orders Placed}} \times 100\%
+\]
+\deflabel Measures supplier reliability in fulfilling purchase orders completely (correct item, full quantity) and on time, providing a composite assessment of supplier delivery performance.
+\intlabel Target fill rates of 95--98\%+ are standard for critical supply chain partners. Low fill rates necessitate higher safety stocks, disrupt production schedules, and increase expediting costs. Poor performers should be subject to supplier development or replacement.
+\end{ratiobox}
+
+\begin{ratiobox}{On-Time Parts Delivery Percentage}
+\formulalabel
+\[\begin{aligned}
+\text{On-Time Parts Delivery \%} &= \frac{\text{Parts Deliveries Arriving On or Before Scheduled Date}}{\text{Total Parts Deliveries}} \\[4pt]
+                                 &\times 100\%
+\end{aligned}\]
+\deflabel Tracks the proportion of inbound supplier deliveries that arrive by the requested or confirmed delivery date, measuring the timeliness dimension of supplier performance independently of quantity completeness.
+\intlabel Late deliveries disrupt production scheduling and may trigger costly line stoppages. Robust supplier performance management, clear delivery requirements, and advance shipping notice (ASN) processes improve on-time delivery rates.
+\end{ratiobox}
+
+\begin{ratiobox}{Purchased Component Defect Rate}
+\formulalabel
+\[
+\text{Purchased Defect Rate} = \frac{\text{Defective Components Received}}{\text{Total Components Received}} \times 100\%
+\]
+(also expressed as a parts-per-million rate, PPM)
+\deflabel Measures the quality level of inbound purchased components by tracking the percentage (or parts-per-million rate) of received items that fail incoming quality inspection or are found defective during production.
+\intlabel Best-in-class supplier quality programmes achieve defect rates in single-digit PPM (parts per million). High defect rates increase rework, scrap, and warranty costs. Certified suppliers receiving ship-to-stock privileges should consistently demonstrate near-zero defect rates.
+\end{ratiobox}
+
+\begin{ratiobox}{Incoming Components Correct Quantity Percentage}
+\formulalabel
+\[
+\text{Correct Quantity \%} = \frac{\text{Deliveries with Correct Quantity Received}}{\text{Total Deliveries Received}} \times 100\%
+\]
+\deflabel Measures the proportion of supplier deliveries that contain the exact quantity ordered (within acceptable tolerance), tracking quantity accuracy independent of quality or timing dimensions.
+\intlabel Short shipments disrupt production and require follow-up, while over-shipments inflate inventory. Quantity discrepancies trigger receiving, payables, and supplier management exceptions. EDI and advanced shipping notices (ASN) significantly improve this metric.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Actual Payments Varying from Purchase Order Price}
+\formulalabel
+\[
+\text{Price Variance \%} = \frac{\text{Invoice Payments Differing from PO Price}}{\text{Total Payments Made}} \times 100\%
+\]
+\deflabel Tracks the frequency with which actual supplier invoice amounts differ from the prices established in the original purchase order, indicating the extent of price discrepancies requiring manual resolution.
+\intlabel High price variance rates increase AP processing costs through manual exception handling, delay payments, and may indicate inadequate price management or maverick purchasing outside approved channels.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Purchase Orders Issued Below Minimum Dollar Level}
+\formulalabel
+\[
+\text{Sub-Minimum POs \%} = \frac{\text{POs Issued Below Minimum Threshold}}{\text{Total POs Issued}} \times 100\%
+\]
+\deflabel Measures the proportion of purchase orders that fall below the organisation's established minimum order value threshold, flagging transactions where administrative processing costs may disproportionately exceed the value of the purchase.
+\intlabel A high percentage indicates process inefficiency—many small orders generate disproportionate administrative overhead. P-card (corporate credit card) programmes, blanket orders, and procurement policy enforcement are the standard remedies.
+\end{ratiobox}
+
+\begin{ratiobox}{Proportion of Corporate Credit Card Usage}
+\formulalabel
+\[
+\text{P-Card Usage \%} = \frac{\text{Purchases Made via Corporate Credit Card}}{\text{Total Purchases (by transaction count or value)}} \times 100\%
+\]
+\deflabel Measures the adoption rate of corporate purchasing cards (P-cards) as a purchasing channel, which eliminate the need for individual purchase orders and streamline low-value, high-frequency procurement transactions.
+\intlabel Higher P-card adoption for appropriate spend categories (office supplies, travel, maintenance) dramatically reduces PO processing costs and AP workload. Programmes should be paired with robust spending controls and monthly card reconciliation.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Receipts Authorized by Purchase Orders}
+\formulalabel
+\[
+\text{PO-Backed Receipts \%} = \frac{\text{Goods Received Against Valid Purchase Orders}}{\text{Total Goods Received}} \times 100\%
+\]
+\deflabel Measures the proportion of inbound goods receipts that are backed by a pre-approved purchase order, indicating the effectiveness of procurement controls in ensuring that all purchases are properly authorised before receipt.
+\intlabel A high percentage (target: 95\%+) ensures that commitments are authorised before goods are received, preventing maverick spending and enabling three-way matching (PO–Receipt–Invoice) for controlled payables processing.
+\end{ratiobox}
+
+\begin{ratiobox}{Freight Audit Recovery Ratio}
+\formulalabel
+\[
+\text{Freight Audit Recovery Ratio} = \frac{\text{Freight Overcharges Identified and Recovered}}{\text{Total Freight Spend Audited}} \times 100\%
+\]
+\deflabel Measures the value of carrier billing errors and overcharges recovered through systematic freight bill auditing as a proportion of total freight spend, quantifying the financial return on freight audit investment.
+\intlabel Industry studies consistently find that 2--5\% of freight invoices contain errors. Freight audit programmes—whether in-house or outsourced—typically deliver self-funding cost recoveries. Higher freight spend companies benefit most from systematic audit.
+\end{ratiobox}
+
+\begin{ratiobox}{Picking Accuracy for Assembled Products}
+\formulalabel
+\[
+\text{Picking Accuracy} = \frac{\text{Orders Picked with Correct Items and Quantities}}{\text{Total Orders Picked}} \times 100\%
+\]
+\deflabel Measures the accuracy of the warehouse pick process for kitted or assembled product orders, tracking whether the correct components in the correct quantities are selected and staged for assembly or shipment.
+\intlabel Picking errors lead to customer shipment errors, returns, rework, and customer dissatisfaction. Best-in-class warehouses achieve 99.9\%+ picking accuracy through barcode scanning, pick-to-light, or voice-directed picking systems.
+\end{ratiobox}
+
+\begin{ratiobox}{Order Fill Rate}
+\formulalabel
+\[
+\text{Order Fill Rate} = \frac{\text{Orders Shipped Complete on First Attempt}}{\text{Total Orders Received}} \times 100\%
+\]
+\deflabel Measures the proportion of customer orders that are fulfilled completely—all items, full quantities, correct specifications—on the first shipment attempt, without backorders or partial fulfilment.
+\intlabel A critical customer service metric. Low fill rates force customers to manage backorders and increase dissatisfaction. Target fill rates above 95\% are standard in most B2B supply chains; some industries target 99\%+. SKUS-level fill rate tracking identifies chronic availability problems.
+\end{ratiobox}
+
+\begin{ratiobox}{Average Time to Ship}
+\formulalabel
+\[
+\text{Avg.\ Time to Ship} = \frac{\sum \text{Days from Order Confirmed to Shipment Dispatched}}{\text{Total Orders Shipped}}
+\]
+\deflabel Measures the average elapsed time from order confirmation (or receipt) to the point at which the goods are dispatched to the carrier, capturing the internal order fulfilment cycle time.
+\intlabel Customer expectations for shipment speed are rising, driven by e-commerce standards. Reducing time to ship requires efficient pick-pack-ship processes, accurate inventory availability, and pre-arranged carrier pickups.
+\end{ratiobox}
+
+\begin{ratiobox}{On-Time Delivery Percentage}
+\formulalabel
+\[
+\text{OTD \%} = \frac{\text{Orders Delivered on or Before Confirmed Delivery Date}}{\text{Total Orders Delivered}} \times 100\%
+\]
+\deflabel Tracks the proportion of customer shipments that are delivered by the date committed to the customer, combining internal cycle time performance with carrier and logistics partner reliability.
+\intlabel On-time delivery is a primary driver of customer satisfaction and retention. OTD targets of 95--99\% are common; failure to meet commitments erodes customer trust, triggers penalties in supply agreements, and drives customer churn.
+\end{ratiobox}
+
+\begin{ratiobox}{Dock-to-Dock Time}
+\formulalabel
+\[
+\text{Dock-to-Dock Time} = \text{Shipment Dispatch Date} - \text{Raw Material Receipt Date (days)}
+\]
+\deflabel The total elapsed time from the receipt of raw materials at the receiving dock to the shipment of finished goods at the outbound dock, encompassing all storage, handling, production, and waiting time within the facility.
+\intlabel Dock-to-dock time is a composite measure of operational throughput and a key metric in lean manufacturing. Reducing it compresses the cash-to-cash cycle, reduces WIP, and lowers the working capital invested in on-site operations.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Products Damaged in Transit}
+\formulalabel
+\[
+\text{Transit Damage \%} = \frac{\text{Units (or Shipments) Reported Damaged on Delivery}}{\text{Total Units (or Shipments) Delivered}} \times 100\%
+\]
+\deflabel Measures the proportion of delivered products that arrive at the customer in a damaged condition, reflecting the quality of packaging design, handling procedures, and carrier selection.
+\intlabel Transit damage generates replacement costs, customer claims, return logistics, and reputational harm. Root cause analysis should distinguish between packaging deficiencies, carrier handling issues, and product design vulnerabilities.
+\end{ratiobox}
+
+\begin{ratiobox}{Percentage of Sales Through Distributors}
+\formulalabel
+\[
+\text{Distributor Sales \%} = \frac{\text{Revenue from Distributor Channel}}{\text{Total Net Sales}} \times 100\%
+\]
+\deflabel Measures the proportion of total revenue flowing through indirect distribution channels (distributors, wholesalers, value-added resellers) as opposed to direct sales, characterising the company's go-to-market channel mix.
+\intlabel A higher distributor percentage indicates reliance on channel partners for market reach, which provides geographic scale at lower direct cost but reduces margin and control. Channel mix decisions profoundly affect pricing, brand management, and customer relationship strategies.
+\end{ratiobox}

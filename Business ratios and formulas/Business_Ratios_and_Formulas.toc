@@ -1,0 +1,14 @@
+\contentsline {chapter}{\numberline {1}Asset Utilization Measurements}{2}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Operating Performance Measurements}{9}{chapter.2}%
+\contentsline {chapter}{\numberline {3}Cash Flow Measurements}{14}{chapter.3}%
+\contentsline {chapter}{\numberline {4}Liquidity Measurements}{20}{chapter.4}%
+\contentsline {chapter}{\numberline {5}Capital Structure and Solvency Measurements}{29}{chapter.5}%
+\contentsline {chapter}{\numberline {6}Return on Investment Measurements}{33}{chapter.6}%
+\contentsline {chapter}{\numberline {7}Market Performance Measurements}{39}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Measurements for the Accounting and Finance Department}{43}{chapter.8}%
+\contentsline {chapter}{\numberline {9}Measurements for the Engineering Department}{52}{chapter.9}%
+\contentsline {chapter}{\numberline {10}Measurements for the Human Resources Department}{58}{chapter.10}%
+\contentsline {chapter}{\numberline {11}Measurements for the Logistics Department}{61}{chapter.11}%
+\contentsline {chapter}{\numberline {12}Measurements for the Production Department}{71}{chapter.12}%
+\contentsline {chapter}{\numberline {13}Measurements for the Sales and Marketing Department}{80}{chapter.13}%
+\contentsline {chapter}{\numberline {14}Using Spreadsheets for Financial Analysis}{86}{chapter.14}%

@@ -1,0 +1,109 @@
+\chapter{Capital Structure and Solvency Measurements}
+
+Capital structure and solvency ratios evaluate a company's long-term financial stability, the mix of debt and equity financing, and its ability to service obligations over time. Creditors and investors use these metrics to assess financial risk and covenant compliance.
+
+% ────────────────────────────────────────────────────────────
+
+\begin{ratiobox}{Times Interest Earned}
+\formulalabel
+\[
+\text{Times Interest Earned (TIE)} = \frac{\text{EBIT}}{\text{Interest Expense}}
+\]
+\deflabel Measures how many times operating earnings (before interest and taxes) cover the period's interest obligations, testing whether the company generates sufficient income to service its debt comfortably.
+\intlabel A TIE above 3.0 is typically considered adequate; below 1.5 raises concern. A ratio below 1.0 means operating income cannot cover interest, indicating insolvency risk. Lenders often include minimum TIE covenants in loan agreements.
+\end{ratiobox}
+
+\begin{ratiobox}{Cash Coverage Ratio}
+\formulalabel
+\[
+\text{Cash Coverage Ratio} = \frac{\text{EBITDA}}{\text{Interest Expense}}
+= \frac{\text{EBIT} + \text{Depreciation} + \text{Amortization}}{\text{Interest Expense}}
+\]
+\deflabel A cash-flow-adjusted version of TIE, adding back non-cash depreciation and amortisation to approximate the actual cash available to service interest, providing a more realistic solvency test.
+\intlabel Preferred over TIE for capital-intensive businesses with heavy depreciation charges. A ratio comfortably above 2.0 indicates adequate cash generation relative to interest obligations.
+\end{ratiobox}
+
+\begin{ratiobox}{Debt Coverage Ratio}
+\formulalabel
+\[
+\text{Debt Service Coverage Ratio (DSCR)} = \frac{\text{Net Operating Income}}{\text{Total Debt Service}}
+\]
+where Total Debt Service includes principal repayment plus interest expense due in the period.
+\deflabel The DSCR tests whether operating income is sufficient to cover all debt obligations—both interest and scheduled principal repayments—during the period. Widely used in project finance and real estate.
+\intlabel A DSCR above 1.25 is commonly required by lenders. A ratio below 1.0 indicates that operating income alone cannot service the debt, requiring supplemental cash from reserves or refinancing.
+\end{ratiobox}
+
+\begin{ratiobox}{Asset Quality Index}
+\formulalabel
+\[
+\text{AQI} = \frac{1 - \dfrac{\text{Current Assets} + \text{Net PP\&E}}{\text{Total Assets}}}{\text{Prior Year AQI}}
+\]
+or expressed in level form: $\text{AQI (level)} = 1 - \dfrac{\text{Current Assets} + \text{Net PP\&E}}{\text{Total Assets}}$.
+\deflabel A Beneish M-Score component, the AQI measures the proportion of total assets comprised of non-physical, less-transparent assets (intangibles, deferred costs, other long-term assets), indicating potential earnings quality risk.
+\intlabel A rising AQI over time suggests assets are shifting toward less verifiable categories, increasing the possibility of inflated balance sheet values. Analysts use it alongside other M-Score variables to assess earnings manipulation risk.
+\end{ratiobox}
+
+\begin{ratiobox}{Accruals to Assets Ratio}
+\formulalabel
+\[\begin{aligned}
+\text{Accruals to Assets Ratio} &= \frac{\text{Net Income} - \text{Cash Flow from Operations}}{\text{Average Total Assets}} \\[4pt]
+                                &\quad - \frac{\text{Cash Flow from Investing}}{\text{Average Total Assets}}
+\end{aligned}\]
+or alternatively: $\dfrac{\Delta\text{Net Operating Assets}}{\text{Average Total Assets}}$ (Sloan's accrual ratio).
+\deflabel Captures the portion of reported earnings attributable to accruals rather than cash, divided by total assets to normalise for firm size. High accruals indicate earnings that are not well-supported by cash flows.
+\intlabel A high accruals ratio (particularly above 5\%) is associated with lower future earnings and stock returns (the accrual anomaly, documented by Sloan, 1996). It flags potential over-statement of current-period income.
+\end{ratiobox}
+
+\begin{ratiobox}{Times Preferred Dividend Earned}
+\formulalabel
+\[
+\text{Times Preferred Dividend Earned} = \frac{\text{Net Income}}{\text{Preferred Dividends}}
+\]
+\deflabel Measures how many times over the company's net income covers the contractual preferred dividend obligation, analogous to TIE but applied to preferred equity rather than debt obligations.
+\intlabel Since preferred dividends are not tax-deductible and are senior to common dividends, a ratio well above 1.0 (ideally 2.0+) is desirable. A ratio near 1.0 leaves no margin of safety for preferred shareholders.
+\end{ratiobox}
+
+\begin{ratiobox}{Debt to Equity Ratio}
+\formulalabel
+\[
+\text{Debt to Equity Ratio} = \frac{\text{Total Debt}}{\text{Total Stockholders' Equity}}
+\]
+\deflabel The primary capital structure metric, comparing the amount of debt financing to equity financing. It reveals the relative claims of creditors versus shareholders on the company's assets and earnings.
+\intlabel Higher ratios indicate greater financial leverage—amplifying returns in good times but increasing risk in downturns. Acceptable levels vary widely by industry: utilities may sustain ratios above 2.0, while technology firms often target below 0.5.
+\end{ratiobox}
+
+\begin{ratiobox}{Funded Capital Ratio}
+\formulalabel
+\[
+\text{Funded Capital Ratio} = \frac{\text{Long-Term Debt}}{\text{Long-Term Debt} + \text{Total Stockholders' Equity}}
+\]
+\deflabel Measures the proportion of the firm's permanent (funded) capital base provided by long-term creditors, excluding short-term financing. Focuses on the stability of the long-term capital structure.
+\intlabel A funded capital ratio above 50\% indicates that long-term debt dominates the permanent capital structure. Lenders view high funded capital ratios as increasing default risk, particularly in cyclical or capital-intensive industries.
+\end{ratiobox}
+
+\begin{ratiobox}{Retained Earnings to Stockholders' Equity}
+\formulalabel
+\[
+\text{RE to Equity} = \frac{\text{Retained Earnings}}{\text{Total Stockholders' Equity}} \times 100\%
+\]
+\deflabel Reveals the proportion of total equity that has been internally generated and retained in the business over time (cumulative profits not distributed as dividends), versus paid-in capital from shareholders.
+\intlabel A high ratio indicates the company has self-financed a large portion of its equity base through profitability and dividend restraint—a sign of financial maturity and internal capital generation strength.
+\end{ratiobox}
+
+\begin{ratiobox}{Preferred Stock to Total Stockholders' Equity}
+\formulalabel
+\[
+\text{Preferred Stock to Equity} = \frac{\text{Preferred Stock (Liquidation Value)}}{\text{Total Stockholders' Equity}} \times 100\%
+\]
+\deflabel Measures the fraction of total equity that is held by preferred shareholders, who have priority over common shareholders in dividends and liquidation proceeds.
+\intlabel A high proportion of preferred equity reduces the residual value available to common shareholders, dilutes common equity returns, and creates a layer of fixed obligation (preferred dividends) ahead of common equity.
+\end{ratiobox}
+
+\begin{ratiobox}{Issued Shares to Authorized Shares}
+\formulalabel
+\[
+\text{Issued to Authorized Ratio} = \frac{\text{Issued Shares (Outstanding + Treasury)}}{\text{Authorized Shares}} \times 100\%
+\]
+\deflabel Measures the proportion of the company's legally authorized share capital that has actually been issued. The gap between authorized and issued shares represents the available capacity for future equity issuance.
+\intlabel A ratio near 100\% means the company has little capacity to issue new shares without shareholder approval for a charter amendment, limiting financial flexibility. A large gap signals substantial dilution capacity available to management.
+\end{ratiobox}

@@ -1,0 +1,94 @@
+\chapter{Market Performance Measurements}
+
+Market performance ratios link a company's financial fundamentals to its market valuation, providing investors and analysts with tools to assess whether a stock is fairly priced, and to gauge shareholder wealth creation relative to peers and the broader market.
+
+% ────────────────────────────────────────────────────────────
+
+\begin{ratiobox}{Insider Stock Buy-Sell Ratio}
+\formulalabel
+\[
+\text{Insider Buy-Sell Ratio} = \frac{\text{Shares Purchased by Corporate Insiders}}{\text{Shares Sold by Corporate Insiders}}
+\]
+over a defined period (typically 3--12 months).
+\deflabel Compares the number of shares purchased on the open market by corporate insiders (officers, directors, large shareholders) to the number they sell, serving as a sentiment signal about management's private view of the company's prospects.
+\intlabel A ratio above 1.0 (more buying than selling) is typically interpreted as a bullish signal—insiders believe shares are undervalued. Insider selling alone is less informative (insiders sell for many reasons), but concentrated buying is a meaningful positive indicator.
+\end{ratiobox}
+
+\begin{ratiobox}{Institutional Capture Rate}
+\formulalabel
+\[
+\text{Institutional Capture Rate} = \frac{\text{Shares Held by Institutional Investors}}{\text{Total Shares Outstanding}} \times 100\%
+\]
+\deflabel Measures the percentage of total outstanding shares held by institutional investors—mutual funds, pension funds, insurance companies, and endowments—reflecting the degree of institutional interest and scrutiny a company attracts.
+\intlabel High institutional ownership (above 70\%) indicates broad professional investment community interest and often better analyst coverage. However, it may also increase share price volatility during institutional rebalancing or redemption events.
+\end{ratiobox}
+
+\begin{ratiobox}{Market Value Added}
+\formulalabel
+\[\begin{aligned}
+\text{MVA} &= \text{Market Capitalization} - \text{Total Invested Capital}\\[4pt]
+           &= (\text{Share Price} \times \text{Shares Outstanding}) - \text{Book Value of Capital}
+\end{aligned}\]
+\deflabel MVA quantifies the total wealth a company has created (or destroyed) for its investors above the capital they have contributed. It is the cumulative stock equivalent of EVA—the present value of all future expected EVA.
+\intlabel Positive MVA indicates that the market values the company above its invested capital—reflecting confidence in future value creation. Negative MVA means the company has destroyed value relative to the capital invested in it.
+\end{ratiobox}
+
+\begin{ratiobox}{Enterprise Value/Earnings Ratio (EV/EBITDA)}
+\formulalabel
+\[
+\text{EV} = \text{Market Cap} + \text{Total Debt} + \text{Preferred Stock} - \text{Cash \& Equivalents}
+\]
+\[
+\text{EV/EBITDA} = \frac{\text{Enterprise Value}}{\text{EBITDA}}
+\]
+\deflabel A capital-structure-neutral valuation multiple comparing the total value of the enterprise (to all capital providers) to earnings before interest, taxes, depreciation, and amortisation—a proxy for pre-tax operating cash flow.
+\intlabel EV/EBITDA is the most widely used M\&A and leveraged buyout valuation multiple. Unlike P/E, it is unaffected by capital structure and tax differences. Lower multiples relative to peers may indicate undervaluation.
+\end{ratiobox}
+
+\begin{ratiobox}{Stock Options to Common Shares Ratio}
+\formulalabel
+\[
+\text{Options to Common Shares} = \frac{\text{Outstanding Stock Options \& Warrants}}{\text{Common Shares Outstanding}} \times 100\%
+\]
+\deflabel Measures the potential dilution of common shareholders arising from outstanding employee stock options, warrants, and convertible securities, expressing the overhang as a percentage of current shares.
+\intlabel A high ratio (above 15--20\%) signals material dilution risk for existing shareholders. It is particularly relevant for technology and start-up companies with large equity compensation programmes. Diluted EPS accounts for this effect.
+\end{ratiobox}
+
+\begin{ratiobox}{Cost of Capital (WACC)}
+\formulalabel
+\[
+\text{WACC} = \frac{E}{V} \cdot R_e + \frac{D}{V} \cdot R_d \cdot (1 - T)
+\]
+where $E$ = equity market value, $D$ = debt market value, $V = E + D$, $R_e$ = cost of equity (e.g., via CAPM: $R_e = R_f + \beta(R_m - R_f)$), $R_d$ = pre-tax cost of debt, $T$ = corporate tax rate.
+\deflabel The Weighted Average Cost of Capital is the blended minimum required rate of return that a company must earn on its asset base to satisfy all capital providers. It serves as the discount rate in DCF valuation and the hurdle rate for investment decisions.
+\intlabel Projects and investments must generate returns above WACC to create shareholder value. The WACC is the threshold separating value creation (ROIC $>$ WACC) from value destruction (ROIC $<$ WACC), directly linking to EVA.
+\end{ratiobox}
+
+\begin{ratiobox}{Sales to Stock Price Ratio}
+\formulalabel
+\[
+\text{Sales to Stock Price Ratio} = \frac{\text{Net Sales per Share}}{\text{Market Price per Share}}
+= \frac{1}{\text{Price-to-Sales (P/S) Ratio}}
+\]
+\deflabel The inverse of the Price/Sales multiple, expressing the revenue generated per dollar of market capitalisation. Higher values indicate more revenue relative to market price—potentially signalling undervaluation.
+\intlabel Useful for valuing companies with negative earnings (e.g., early-stage businesses) where P/E is undefined. A high sales-to-price ratio suggests the market assigns low valuation per dollar of revenue, warranting investigation of margin potential.
+\end{ratiobox}
+
+\begin{ratiobox}{Price/Earnings Ratio}
+\formulalabel
+\[
+\text{P/E Ratio} = \frac{\text{Market Price per Share}}{\text{Earnings per Share (EPS)}}
+\]
+(Trailing P/E uses last 12 months' EPS; Forward P/E uses next 12 months' estimated EPS.)
+\deflabel The most widely cited equity valuation multiple, the P/E ratio expresses how much investors are willing to pay for each dollar of earnings, reflecting growth expectations, risk, and market sentiment.
+\intlabel High P/E ratios reflect high growth expectations or low perceived risk; low P/E ratios may indicate undervaluation, value characteristics, or earnings concerns. Comparison to the historical average P/E and industry peers provides essential context.
+\end{ratiobox}
+
+\begin{ratiobox}{Capitalization Rate}
+\formulalabel
+\[
+\text{Capitalization Rate (Cap Rate)} = \frac{\text{Net Operating Income (NOI)}}{\text{Current Market Value of Asset}}
+\]
+\deflabel Most commonly used in real estate, the capitalization rate is the rate at which a stream of net operating income is converted into (or implies) an asset value—essentially the inverse of the income multiple applied to the asset.
+\intlabel Lower cap rates imply higher asset valuations (investors accept lower yields for quality or stability). Higher cap rates indicate higher expected returns but also higher risk or lower quality. Cap rates are analogous to earnings yields in equity valuation.
+\end{ratiobox}

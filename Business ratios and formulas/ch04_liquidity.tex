@@ -1,0 +1,267 @@
+\chapter{Liquidity Measurements}
+
+Liquidity ratios assess a company's ability to meet its short-term obligations as they fall due. They examine the composition and velocity of working capital—receivables, inventory, payables, and cash—and their adequacy relative to current liabilities.
+
+% ────────────────────────────────────────────────────────────
+
+\begin{ratiobox}{Accounts Receivable Turnover}
+\formulalabel
+\[
+\text{AR Turnover} = \frac{\text{Net Credit Sales}}{\text{Average Accounts Receivable}}
+\]
+\deflabel Measures how many times in a period the company collects its average accounts receivable balance, indicating the efficiency of the credit granting and collections function.
+\intlabel Higher turnover implies rapid collections and tight credit management. Very high ratios may indicate overly restrictive credit terms that limit sales. Low turnover suggests slow collections or lenient credit policies increasing default risk.
+\end{ratiobox}
+
+\begin{ratiobox}{Average Receivable Collection Period}
+\formulalabel
+\[
+\text{Days Sales Outstanding (DSO)} = \frac{365}{\text{AR Turnover}}
+= \frac{\text{Average Accounts Receivable}}{\text{Net Credit Sales / 365}}
+\]
+\deflabel Expresses the average number of days it takes the company to collect payment after a sale is made—also known as Days Sales Outstanding (DSO). A key metric for cash cycle management.
+\intlabel DSO should be compared against the company's stated credit terms. If DSO significantly exceeds terms (e.g., 60 days DSO on net-30 terms), collections are lagging and cash conversion is strained.
+\end{ratiobox}
+
+\begin{ratiobox}{Days Delinquent Sales Outstanding}
+\formulalabel
+\[
+\text{DDSO} = \text{DSO} - \text{Best Possible DSO}
+= \frac{\text{Delinquent Accounts Receivable}}{\text{Annual Credit Sales / 365}}
+\]
+\deflabel Isolates the portion of DSO attributable to overdue, past-due receivables (beyond the credit term), separating the unavoidable component (current receivables) from the avoidable delinquency problem.
+\intlabel A rising DDSO signals worsening collection effectiveness or customer financial stress. It focuses management attention on the controllable delay in receivables beyond normal payment terms.
+\end{ratiobox}
+
+\begin{ratiobox}{Days Sales in Receivables Index}
+\formulalabel
+\[
+\text{DSRI} = \frac{\text{AR}_t / \text{Net Sales}_t}{\text{AR}_{t-1} / \text{Net Sales}_{t-1}}
+\]
+\deflabel Compares the ratio of receivables to sales in the current period versus the prior period. A component of the Beneish M-Score used to detect potential revenue manipulation through premature recognition.
+\intlabel A DSRI significantly above 1.0 suggests that receivables are growing faster than sales, possibly indicating channel stuffing, lenient credit extension to boost reported revenue, or genuine collection deterioration.
+\end{ratiobox}
+
+\begin{ratiobox}{Accounts Receivable Investment}
+\formulalabel
+\[
+\text{AR Investment} = \text{Accounts Receivable} \times \frac{\text{Cost of Goods Sold}}{\text{Net Sales}}
+\]
+\deflabel Estimates the actual cost basis of the funds tied up in accounts receivable, as opposed to the face value of receivables, reflecting the company's true working capital investment in extending credit to customers.
+\intlabel This metric helps management understand the real cost of the credit programme. Reducing DSO by one day reduces AR Investment by approximately one day's cost of sales, directly improving cash flow.
+\end{ratiobox}
+
+\begin{ratiobox}{Ending Receivable Balance}
+\formulalabel
+\[
+\text{Ending AR} = \text{Beginning AR} + \text{Credit Sales} - \text{Cash Collections} - \text{Write-Offs}
+\]
+\deflabel A reconciliation of the accounts receivable ledger showing how the closing balance is derived from opening receivables, new credit sales, cash collected, and any amounts written off as uncollectable.
+\intlabel Monitoring the components of this equation highlights collection shortfalls (low cash collections) or deteriorating credit quality (rising write-offs) before they appear clearly in ratio analysis.
+\end{ratiobox}
+
+\begin{ratiobox}{Inventory to Sales Ratio}
+\formulalabel
+\[
+\text{Inventory to Sales Ratio} = \frac{\text{Ending Inventory}}{\text{Net Sales}}
+\]
+\deflabel Measures the proportion of sales supported by current inventory levels; the inverse of inventory turnover scaled by sales rather than COGS. A rising ratio indicates inventory building relative to revenue.
+\intlabel A rising ratio may signal over-stocking, slowing demand, or production imbalances. A declining ratio indicates inventory efficiency but may also signal supply chain tightness or stockout risk.
+\end{ratiobox}
+
+\begin{ratiobox}{Inventory Turnover}
+\formulalabel
+\[
+\text{Inventory Turnover} = \frac{\text{Cost of Goods Sold}}{\text{Average Inventory}}
+\]
+\deflabel Measures how many times per period the inventory stock is sold and replaced, indicating inventory management efficiency, demand strength, and the risk of obsolescence.
+\intlabel Higher turnover generally signals efficient inventory management, strong sales, and reduced obsolescence risk. Very high turnover may indicate stockout risk. Low turnover suggests slow-moving inventory, over-purchasing, or weak demand.
+\end{ratiobox}
+
+\begin{ratiobox}{Inventory to Working Capital Ratio}
+\formulalabel
+\[
+\text{Inventory to Working Capital} = \frac{\text{Inventory}}{\text{Working Capital}}
+\]
+where $\text{Working Capital} = \text{Current Assets} - \text{Current Liabilities}$.
+\deflabel Reveals how much of net working capital is committed to inventory, indicating the relative illiquidity of the current asset base. Inventory is the least liquid current asset.
+\intlabel A ratio above 1.0 means inventory exceeds net working capital entirely—a sign of heavy inventory financing with current liabilities. High ratios increase vulnerability to inventory write-downs and supply disruption.
+\end{ratiobox}
+
+\begin{ratiobox}{Liquidity Index}
+\formulalabel
+\[
+\text{Liquidity Index} = \frac{\sum (\text{Days to Convert Asset} \times \text{Asset Value})}{\sum \text{Asset Value}}
+\]
+\deflabel A weighted average measure of how many days it takes to convert current assets into cash, weighting each asset category by its book value. Lower values indicate faster liquidity conversion.
+\intlabel Unlike simple ratios, the liquidity index accounts for the fact that different assets (cash, receivables, inventory) convert to cash at different speeds. It gives a more nuanced picture of short-term liquidity than the current ratio alone.
+\end{ratiobox}
+
+\begin{ratiobox}{Accounts Payable Days}
+\formulalabel
+\[
+\text{AP Days} = \frac{\text{Accounts Payable}}{\text{Cost of Goods Sold / 365}}
+= \frac{\text{Accounts Payable} \times 365}{\text{Purchases or COGS}}
+\]
+\deflabel Measures the average number of days the company takes to pay its trade creditors. It reflects the extent to which the company uses supplier financing to fund its operations.
+\intlabel Longer AP days conserve cash and use supplier credit efficiently, but excessively long days may damage supplier relationships or signal financial stress. It should be compared against industry norms and supplier payment terms.
+\end{ratiobox}
+
+\begin{ratiobox}{Accounts Payable Turnover}
+\formulalabel
+\[
+\text{AP Turnover} = \frac{\text{Total Purchases (or COGS)}}{\text{Average Accounts Payable}}
+\]
+\deflabel The reciprocal concept of AP days, measuring how many times per period the company pays off its average payables balance. Lower turnover means payables are held longer (more supplier financing).
+\intlabel Declining AP turnover indicates the company is taking longer to pay suppliers—beneficial for cash flow but potentially indicative of cash constraints or strategic payables stretching.
+\end{ratiobox}
+
+\begin{ratiobox}{Current Ratio}
+\formulalabel
+\[
+\text{Current Ratio} = \frac{\text{Current Assets}}{\text{Current Liabilities}}
+\]
+\deflabel The most widely used liquidity metric, expressing how many dollars of current assets are available to cover each dollar of current liabilities due within one year.
+\intlabel A ratio above 1.0 indicates that current assets exceed current liabilities; 1.5–2.0 is commonly regarded as healthy. A ratio below 1.0 may signal working capital stress, though some industries (e.g., retail with fast inventory turns) routinely operate below 1.0.
+\end{ratiobox}
+
+\begin{ratiobox}{Quick Ratio}
+\formulalabel
+\[
+\text{Quick Ratio} = \frac{\text{Cash} + \text{Marketable Securities} + \text{Net Accounts Receivable}}{\text{Current Liabilities}}
+\]
+\deflabel A more stringent liquidity test than the current ratio, the quick ratio excludes inventory and prepaid expenses—assets that cannot be rapidly converted to cash—to test whether the company can meet current obligations without liquidating stock.
+\intlabel A ratio of 1.0 or above is generally considered adequate. Industries with slow-moving inventory need particular attention here. A declining quick ratio alongside a stable current ratio suggests inventory is accumulating as a proportion of working capital.
+\end{ratiobox}
+
+\begin{ratiobox}{Cash Ratio}
+\formulalabel
+\[
+\text{Cash Ratio} = \frac{\text{Cash \& Cash Equivalents} + \text{Marketable Securities}}{\text{Current Liabilities}}
+\]
+\deflabel The most conservative liquidity test, indicating whether the company can settle all current liabilities using only its most liquid assets (cash and near-cash), without collecting receivables or selling inventory.
+\intlabel Rarely equals or exceeds 1.0 in practice. Values between 0.2 and 0.5 are common. Primarily used by creditors and analysts assessing extreme stress scenarios or evaluating companies in financial distress.
+\end{ratiobox}
+
+\begin{ratiobox}{Sales to Current Assets Ratio}
+\formulalabel
+\[
+\text{Sales to Current Assets Ratio} = \frac{\text{Net Sales}}{\text{Average Current Assets}}
+\]
+\deflabel Measures the revenue generated per dollar of current assets, indicating how productively short-term assets (cash, receivables, inventory) are being used to generate sales volume.
+\intlabel A higher ratio indicates efficient management of current assets relative to revenue. A declining ratio suggests current assets are growing faster than sales—possibly due to inventory build-up or collection slowdowns.
+\end{ratiobox}
+
+\begin{ratiobox}{Working Capital Productivity}
+\formulalabel
+\[
+\text{Working Capital Productivity} = \frac{\text{Net Sales}}{\text{Working Capital}}
+\]
+(Same form as the Sales to Working Capital Ratio.)
+\deflabel Measures how efficiently net working capital (current assets minus current liabilities) is being deployed to generate revenue. A high value indicates lean, productive management of the operating cycle.
+\intlabel Improvement in working capital productivity—by collecting faster, managing inventory tightly, or extending payables appropriately—directly releases cash and reduces financing requirements without new investment.
+\end{ratiobox}
+
+\begin{ratiobox}{Days of Working Capital}
+\formulalabel
+\[
+\text{Days of Working Capital} = \frac{\text{Working Capital}}{\text{Net Sales / 365}}
+= \frac{\text{Working Capital} \times 365}{\text{Net Sales}}
+\]
+\deflabel Converts the working capital balance into days of revenue, indicating how many days of sales revenue are tied up in net working capital at any given time.
+\intlabel A smaller number of days indicates tighter working capital management and a faster cash conversion cycle. Monitoring trends reveals whether management is improving or degrading working capital efficiency as the business grows.
+\end{ratiobox}
+
+\begin{ratiobox}{Weighted Working Capital}
+\formulalabel
+\[
+\text{Weighted Working Capital} = \sum_{i} \left( w_i \times \text{Working Capital Component}_i \right)
+\]
+where $w_i$ are weights based on liquidity, risk, or strategic importance assigned to each component (cash, receivables, inventory, payables).
+\deflabel A refined approach to working capital analysis that assigns different weights to each component based on their relative liquidity or strategic contribution, yielding a single composite score.
+\intlabel Used in industries where the liquidity profile of working capital components varies significantly, enabling management to track and compare the risk-adjusted quality of working capital across periods or business units.
+\end{ratiobox}
+
+\begin{ratiobox}{Defensive Interval Ratio}
+\formulalabel
+\[
+\text{Defensive Interval Ratio} = \frac{\text{Cash} + \text{Marketable Securities} + \text{Net Receivables}}{\text{Daily Operating Expenses}}
+\]
+where Daily Operating Expenses $= \frac{\text{Annual Cash Operating Expenses}}{365}$.
+\deflabel Measures how many days the company can continue funding its daily operations using only its most liquid assets, without relying on sales revenue or new financing. A true survival-horizon metric.
+\intlabel A ratio of 30–90 days is often considered adequate for most businesses. Companies in volatile industries or with lumpy revenue should target higher values to provide adequate operational runway during revenue interruptions.
+\end{ratiobox}
+
+\begin{ratiobox}{Current Liability Ratio}
+\formulalabel
+\[
+\text{Current Liability Ratio} = \frac{\text{Current Liabilities}}{\text{Total Liabilities}}
+\]
+\deflabel Shows the proportion of total obligations that are due within one year, indicating the short-term concentration of liabilities and the urgency of the company's debt repayment schedule.
+\intlabel A high ratio signals that a large share of debt matures soon, creating refinancing risk or liquidity pressure. A low ratio indicates a predominantly long-term debt structure with more manageable near-term cash requirements.
+\end{ratiobox}
+
+\begin{ratiobox}{Required Current Liabilities to Total Current Liabilities Ratio}
+\formulalabel
+\[
+\text{Required CL Ratio} = \frac{\text{Required (Necessary) Current Liabilities}}{\text{Total Current Liabilities}}
+\]
+where required current liabilities are those that must be paid to continue operations (e.g., trade payables, wages payable), as opposed to discretionary or financial liabilities.
+\deflabel Distinguishes between current liabilities that are operationally essential and those that represent financial or discretionary obligations, revealing the composition and nature of short-term debt.
+\intlabel A high ratio of necessary-to-total current liabilities indicates that most short-term obligations arise from operations (trade credit, accrued wages), which is typical and healthy for most businesses.
+\end{ratiobox}
+
+\begin{ratiobox}{Working Capital to Debt Ratio}
+\formulalabel
+\[
+\text{Working Capital to Debt Ratio} = \frac{\text{Working Capital}}{\text{Total Debt}}
+\]
+\deflabel Tests whether the company's net liquid resources (current assets minus current liabilities) are sufficient relative to its total debt burden, providing a combined solvency and liquidity signal.
+\intlabel A positive and growing ratio indicates that liquid assets are expanding relative to total debt, a healthy sign. A negative ratio means the company has negative working capital and faces significant short-term liquidity risk.
+\end{ratiobox}
+
+\begin{ratiobox}{Risky Asset Conversion Ratio}
+\formulalabel
+\[
+\text{Risky Asset Conversion Ratio} = \frac{\text{Risky (Illiquid) Current Assets}}{\text{Current Liabilities}}
+\]
+where risky assets are those most susceptible to impairment—typically slow-moving inventory, disputed receivables, or assets with limited marketability.
+\deflabel Assesses liquidity risk by isolating the most illiquid or uncertain current assets as a coverage test for current liabilities, providing a stress-case view of the current ratio.
+\intlabel A high ratio implies significant reliance on assets that may prove difficult to convert to cash at face value, increasing actual liquidity risk beyond what the standard current ratio suggests.
+\end{ratiobox}
+
+\begin{ratiobox}{Noncurrent Assets to Noncurrent Liabilities Ratio}
+\formulalabel
+\[
+\text{NC Assets to NC Liabilities} = \frac{\text{Noncurrent Assets}}{\text{Noncurrent Liabilities}}
+\]
+\deflabel A long-term counterpart to the current ratio, this measure tests whether long-term assets (PP\&E, intangibles, long-term investments) adequately cover long-term obligations (long-term debt, deferred liabilities, pension obligations).
+\intlabel A ratio above 1.0 indicates that long-term assets exceed long-term liabilities, providing a structural margin of safety for long-term creditors. Values below 1.0 may signal over-leveraging of the long-term asset base.
+\end{ratiobox}
+
+\begin{ratiobox}{Short-Term Debt to Long-Term Debt Ratio}
+\formulalabel
+\[
+\text{ST to LT Debt Ratio} = \frac{\text{Short-Term Debt (due within 1 year)}}{\text{Long-Term Debt (due after 1 year)}}
+\]
+\deflabel Characterises the maturity structure of the company's debt portfolio, indicating whether obligations are concentrated in the near term (short-term heavy) or spread over longer horizons (long-term heavy).
+\intlabel A high ratio indicates significant near-term refinancing requirements and rollover risk. A low ratio indicates a more stable, long-dated debt structure, providing greater predictability in debt management.
+\end{ratiobox}
+
+\begin{ratiobox}{Altman's Z-Score Bankruptcy Prediction Formula}
+\formulalabel
+\[
+Z = 1.2\,X_1 + 1.4\,X_2 + 3.3\,X_3 + 0.6\,X_4 + 1.0\,X_5
+\]
+\[
+X_1 = \frac{\text{Working Capital}}{\text{Total Assets}}, \quad
+X_2 = \frac{\text{Retained Earnings}}{\text{Total Assets}}, \quad
+X_3 = \frac{\text{EBIT}}{\text{Total Assets}}
+\]
+\[
+X_4 = \frac{\text{Market Value of Equity}}{\text{Total Liabilities}}, \quad
+X_5 = \frac{\text{Net Sales}}{\text{Total Assets}}
+\]
+\deflabel Developed by Edward Altman (1968), the Z-Score is a multivariate discriminant model that combines five financial ratios to produce a single score predicting the probability of corporate bankruptcy within two years.
+\intlabel $Z > 2.99$: safe zone; $1.81 < Z < 2.99$: grey zone; $Z < 1.81$: distress zone. Despite its age, the model remains widely used in credit analysis and financial distress prediction, particularly for manufacturing firms.
+\end{ratiobox}

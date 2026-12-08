@@ -1,0 +1,261 @@
+\chapter{Measurements for the Production Department}
+
+Production metrics monitor the capacity, efficiency, quality, and reliability of the manufacturing function. They connect the physical output of the factory floor to financial performance, drawing on frameworks from the Theory of Constraints, lean manufacturing, and total productive maintenance.
+
+% ────────────────────────────────────────────────────────────
+
+\begin{ratiobox}{Constraint Productivity}
+\formulalabel
+\[
+\text{Constraint Productivity} = \frac{\text{Throughput (Revenue} - \text{Totally Variable Costs)}}{\text{Constraint Operating Time}}
+\]
+\deflabel From the Theory of Constraints (Goldratt), this metric measures the rate of throughput dollar generation per unit of time at the system's binding constraint (bottleneck), evaluating how productively the scarce resource is being exploited.
+\intlabel Since the constraint limits total system output, maximising constraint productivity directly maximises total throughput. Every minute of constraint time lost to downtime, setups, or defects is throughput that can never be recovered.
+\end{ratiobox}
+
+\begin{ratiobox}{Takt Time}
+\formulalabel
+\[
+\text{Takt Time} = \frac{\text{Net Available Production Time per Period}}{\text{Customer Demand Rate (Units per Period)}}
+\]
+\deflabel From the German word for beat or pulse, takt time is the rate at which the production system must produce one unit to keep pace with customer demand. It sets the production tempo for lean, demand-synchronised manufacturing.
+\intlabel Takt time is the fundamental pacing reference for lean production. Cycle times longer than takt time create backlogs; shorter cycle times create idle capacity. Balancing the production line to takt time is the central design principle of lean systems.
+\end{ratiobox}
+
+\begin{ratiobox}{Constraint Rework Percentage}
+\formulalabel
+\[
+\text{Constraint Rework \%} = \frac{\text{Units Requiring Rework at the Constraint}}{\text{Total Units Processed at the Constraint}} \times 100\%
+\]
+\deflabel Measures the proportion of units processed through the bottleneck operation that require rework before meeting quality standards, quantifying the quality-driven waste of irreplaceable constraint capacity.
+\intlabel Even small rework percentages at the constraint have an outsized impact on system throughput. Each reworked unit consumes scarce constraint time twice. Prioritising quality at the constraint is a core Theory of Constraints prescription.
+\end{ratiobox}
+
+\begin{ratiobox}{Constraint Schedule Attainment}
+\formulalabel
+\[
+\text{Constraint Schedule Attainment} = \frac{\text{Actual Constraint Output}}{\text{Planned (Scheduled) Constraint Output}} \times 100\%
+\]
+\deflabel Measures the extent to which the bottleneck resource achieves its production schedule, reflecting the reliability of constraint operations and the effectiveness of subordination of all other resources to the constraint's needs.
+\intlabel High schedule attainment at the constraint (above 95\%) ensures predictable system throughput. Misses indicate inadequate buffer stock in front of the constraint, poor scheduling, or reliability issues at the bottleneck operation.
+\end{ratiobox}
+
+\begin{ratiobox}{Constraint Utilization}
+\formulalabel
+\[
+\text{Constraint Utilization} = \frac{\text{Productive Constraint Operating Time}}{\text{Total Available Time}} \times 100\%
+\]
+\deflabel Measures the proportion of available time during which the constraint is actively producing value-added output, excluding time lost to downtime, setups, changeovers, and waiting. The constraint should be utilised as close to 100\% as practical.
+\intlabel Unlike non-constraint resources (where 100\% utilisation creates queues), maximum utilisation of the constraint is desirable. An idle constraint is lost throughput. Constraint protection buffers and disciplined scheduling are used to maximise this metric.
+\end{ratiobox}
+
+\begin{ratiobox}{Operational Equipment Effectiveness (OEE)}
+\formulalabel
+\[
+\text{OEE} = \text{Availability} \times \text{Performance} \times \text{Quality}
+\]
+\[\begin{aligned}
+\text{Availability} &= \frac{\text{Operating Time}}{\text{Planned Production Time}}, \\[4pt]
+\text{Performance}  &= \frac{\text{Actual Output}}{\text{Theoretical Maximum Output}}, \\[4pt]
+\text{Quality}      &= \frac{\text{Good Units}}{\text{Total Units Started}}
+\end{aligned}\]
+\deflabel OEE is the gold standard measure of manufacturing equipment productivity, decomposing overall effectiveness into three multiplicative loss dimensions: unplanned downtime (availability), speed losses (performance), and defect losses (quality).
+\intlabel World-class OEE is considered to be 85\%+. An OEE of 100\% means the machine runs all scheduled time, at full rated speed, producing only defect-free parts. Each component identifies distinct improvement priorities: maintenance (availability), speed optimisation (performance), or quality systems (quality).
+\end{ratiobox}
+
+\begin{ratiobox}{Degree of Unbalance}
+\formulalabel
+\[\begin{aligned}
+\text{Degree of Unbalance} &= \frac{\text{Max Workstation Cycle Time} - \text{Min Workstation Cycle Time}}{\text{Takt Time}} \\[4pt]
+                           &\times 100\%
+\end{aligned}\]
+\deflabel Measures the spread between the fastest and slowest workstations on a production line relative to takt time, quantifying how uneven the work content distribution is across the production system.
+\intlabel A high degree of unbalance creates bottlenecks at overloaded workstations and idle time at underloaded ones, reducing line efficiency. Line balancing—redistributing tasks to equalise cycle times across workstations—is the primary corrective technique.
+\end{ratiobox}
+
+\begin{ratiobox}{Throughput Effectiveness}
+\formulalabel
+\[
+\text{Throughput Effectiveness} = \frac{\text{Actual System Throughput}}{\text{Maximum Possible Throughput}} \times 100\%
+\]
+\deflabel Compares actual production output to the theoretical maximum the system could produce if the constraint operated without any losses, measuring total system-level throughput efficiency across all six loss categories.
+\intlabel Similar conceptually to OEE but applied at the system rather than equipment level. It captures the cumulative impact of all losses—availability, performance, quality, and planning—on the total output of the production system.
+\end{ratiobox}
+
+\begin{ratiobox}{Manufacturing Critical Path Time}
+\formulalabel
+\[
+\text{Manufacturing Critical Path Time} = \sum_{\text{critical path}} \text{Activity Duration}_i \text{ (days)}
+\]
+\deflabel The longest chain of dependent production activities from order release to finished goods, establishing the minimum lead time achievable under current operations. It is the production system's equivalent of the project management critical path.
+\intlabel Reducing manufacturing critical path time compresses lead times, improves delivery responsiveness, and reduces work-in-process inventory. Value stream mapping is the primary tool for identifying and eliminating non-value-adding time on the critical path.
+\end{ratiobox}
+
+\begin{ratiobox}{Manufacturing Efficiency}
+\formulalabel
+\[
+\text{Manufacturing Efficiency} = \frac{\text{Standard Hours Earned (Produced)}}{\text{Actual Hours Worked}} \times 100\%
+\]
+\deflabel Compares the standard hours allowed for the actual work performed to the actual hours consumed, measuring labour and machine productivity against the engineered time standard. An efficiency above 100\% means working faster than standard.
+\intlabel Manufacturing efficiency tracks labour and machine productivity trends. Persistent inefficiency below 80\% warrants review of standards, workforce training, equipment reliability, or production planning. Inflated standards can artificially elevate reported efficiency.
+\end{ratiobox}
+
+\begin{ratiobox}{Break-Even Plant Capacity}
+\formulalabel
+\[
+\text{Break-Even Capacity \%} = \frac{\text{Fixed Manufacturing Costs}}{\text{Contribution Margin per Unit} \times \text{Full Capacity Output}} \times 100\%
+\]
+\deflabel Expresses the break-even point in terms of the percentage of plant capacity that must be utilised to cover all fixed manufacturing costs, providing an operational interpretation of the financial break-even concept.
+\intlabel A plant with a low break-even capacity percentage is resilient to demand downturns. High break-even capacity percentages indicate high fixed cost leverage, requiring volume discipline and demand planning to maintain positive manufacturing contribution.
+\end{ratiobox}
+
+\begin{ratiobox}{Manufacturing Effectiveness}
+\formulalabel
+\[
+\text{Manufacturing Effectiveness} = \frac{\text{Actual Saleable Output}}{\text{Standard (Planned) Output for the Period}} \times 100\%
+\]
+\deflabel Measures how well the production function delivers its planned output of saleable (good quality) product, accounting for both throughput shortfalls and quality losses relative to the production plan.
+\intlabel Manufacturing effectiveness provides an outcome-oriented view of production performance. Unlike efficiency (which compares to standard hours), effectiveness compares to planned saleable units, capturing the total value delivered to the business.
+\end{ratiobox}
+
+\begin{ratiobox}{Productivity Index}
+\formulalabel
+\[
+\text{Productivity Index} = \frac{\text{Output per Input Unit}_{\text{current period}}}{\text{Output per Input Unit}_{\text{base period}}}
+\]
+\deflabel A multi-factor or single-factor productivity index that tracks changes in the ratio of output to input (labour, materials, energy, or a composite) over time, measuring productivity improvement or deterioration relative to a baseline.
+\intlabel Productivity indices enable period-over-period and plant-to-plant performance comparisons. A rising index confirms that the operation is achieving more output per unit of resource consumed, directly contributing to cost competitiveness.
+\end{ratiobox}
+
+\begin{ratiobox}{Unit Output per Direct Labor Hour}
+\formulalabel
+\[
+\text{Output per DLH} = \frac{\text{Units Produced}}{\text{Direct Labor Hours Consumed}}
+\]
+\deflabel Measures labour productivity at the most granular level by expressing production volume per hour of direct labour, enabling comparison across shifts, cells, plants, and time periods.
+\intlabel Rising output per direct labor hour reflects improved labour efficiency through skill development, process improvement, or automation. It is also used to validate or update labour routing standards and to assess the impact of capital investments.
+\end{ratiobox}
+
+\begin{ratiobox}{Average Equipment Setup Time}
+\formulalabel
+\[
+\text{Avg.\ Setup Time} = \frac{\text{Total Setup (Changeover) Time}}{\text{Number of Setups Performed}}
+\]
+\deflabel Measures the average time required to changeover a machine or production line from one product or configuration to another, a primary target of SMED (Single-Minute Exchange of Die) improvement programmes.
+\intlabel Reducing setup time is central to lean manufacturing. Shorter setups enable smaller production batches (reducing inventory), more frequent product changeovers (increasing flexibility), and greater constraint utilisation. World-class changeovers are measured in minutes, not hours.
+\end{ratiobox}
+
+\begin{ratiobox}{Unscheduled Machine Downtime Percentage}
+\formulalabel
+\[
+\text{Unscheduled Downtime \%} = \frac{\text{Unplanned Downtime Hours}}{\text{Total Scheduled Production Hours}} \times 100\%
+\]
+\deflabel Tracks the proportion of scheduled production time lost to unexpected equipment failures, breakdowns, and unplanned stoppages—the ``availability'' loss category in OEE analysis.
+\intlabel Unscheduled downtime is the most disruptive and costly form of production loss. Total Productive Maintenance (TPM) programmes target reduction of unscheduled downtime to below 2--3\% through planned maintenance, operator care, and failure analysis.
+\end{ratiobox}
+
+\begin{ratiobox}{Mean Time Between Failures (MTBF)}
+\formulalabel
+\[
+\text{MTBF} = \frac{\text{Total Operating Time}}{\text{Number of Failures}}
+\]
+\deflabel A reliability engineering metric expressing the average operating time between equipment failures, characterising the inherent reliability of machinery and maintenance programme effectiveness.
+\intlabel Higher MTBF indicates greater equipment reliability and more effective preventive maintenance. MTBF trends drive maintenance interval decisions, spare parts stocking strategies, and capital replacement planning. It is complementary to Mean Time to Repair (MTTR).
+\end{ratiobox}
+
+\begin{ratiobox}{Acceptable Product Completion Percentage}
+\formulalabel
+\[
+\text{Acceptable Completion \%} = \frac{\text{Units Completed Meeting All Quality Specifications}}{\text{Total Units Started in Production}} \times 100\%
+\]
+\deflabel Measures the proportion of production starts that result in fully acceptable finished units without rework, repair, or rejection, capturing the overall effectiveness of the quality control system across the entire production process.
+\intlabel A high acceptable completion percentage minimises rework labour, material waste, and inspection costs. It is a broad measure complementing first-time-through yield by focusing on the final output quality rather than in-process performance.
+\end{ratiobox}
+
+\begin{ratiobox}{Work-in-Process Turnover}
+\formulalabel
+\[
+\text{WIP Turnover} = \frac{\text{Cost of Goods Manufactured}}{\text{Average Work-in-Process Inventory}}
+\]
+\deflabel Measures how many times work-in-process inventory is cycled through the production system per period, indicating the speed of conversion from input materials to finished goods.
+\intlabel Higher WIP turnover reflects faster flow through the production system, indicating lower cycle times and leaner operations. Low WIP turnover signals long production cycle times, large batch sizes, or significant queuing at bottleneck operations.
+\end{ratiobox}
+
+\begin{ratiobox}{Work-in-Process to Standard Work-in-Process}
+\formulalabel
+\[
+\text{WIP to Standard WIP} = \frac{\text{Actual WIP (units or value)}}{\text{Standard WIP (units or value)}}
+\]
+where Standard WIP is the minimum WIP required to keep the system running efficiently.
+\deflabel Compares actual work-in-process inventory to the theoretically optimal (standard) WIP level, indicating whether excess inventory has accumulated in the production system beyond what is needed to maintain flow.
+\intlabel A ratio above 1.0 indicates excess WIP accumulation—a symptom of batch sizes that are too large, unbalanced flows, or constraint mismanagement. Reduction toward 1.0 reduces cycle time and working capital.
+\end{ratiobox}
+
+\begin{ratiobox}{Scrap Percentage}
+\formulalabel
+\[
+\text{Scrap \%} = \frac{\text{Scrap Cost (Material + Labour + Overhead)}}{\text{Total Manufacturing Cost}} \times 100\%
+\]
+\deflabel Measures the proportion of total manufacturing cost consumed by production that results in scrapped (irreparably defective) output, representing waste that generates zero revenue and must be covered by the margin on good output.
+\intlabel Rising scrap percentages indicate quality control failures, material defects, or process instability. Scrap tracking by operation, product, and material type identifies root causes. Six Sigma and statistical process control techniques are primary improvement tools.
+\end{ratiobox}
+
+\begin{ratiobox}{First-Time-Through Yield}
+\formulalabel
+\[\begin{aligned}
+\text{FTT Yield} &= \frac{\text{Units Completed Without Defect, Rework, or Repair}}{\text{Total Units Entering the Process}} \\[4pt]
+                 &\times 100\%
+\end{aligned}\]
+\deflabel The gold standard quality measure for a production process, FTT yield counts only units that pass every inspection point and exit the process in full conformance with specifications on their very first pass through—no rework, no repair, no retest.
+\intlabel FTT yield captures the true quality performance of the process, including the cost of ``hidden factory'' rework activities. A process with 90\% FTT yield has 10\% of its output requiring additional costly handling before being accepted.
+\end{ratiobox}
+
+\begin{ratiobox}{Warranty Claims Percentage (Production)}
+\formulalabel
+\[
+\text{Warranty Claims \%} = \frac{\text{Total Warranty Repair and Replacement Costs}}{\text{Net Sales}} \times 100\%
+\]
+\deflabel In the production context, warranty costs represent the delayed cost of manufacturing defects that escaped detection before delivery. This metric connects in-plant quality performance to post-sale financial liability.
+\intlabel High warranty rates signal systematic quality failures in design or manufacturing. Tracking warranty claims by product, model year, and failure mode creates a feedback loop for engineering and production quality improvement.
+\end{ratiobox}
+
+\begin{ratiobox}{Maintenance Expense to Fixed Assets Ratio}
+\formulalabel
+\[
+\text{Maintenance Expense to Fixed Assets} = \frac{\text{Total Maintenance Expense}}{\text{Net Fixed Assets}} \times 100\%
+\]
+\deflabel Expresses annual maintenance spending as a proportion of the net book value of fixed assets, providing a normalised view of maintenance investment relative to asset base size.
+\intlabel A ratio below 2\% may indicate under-investment in maintenance, increasing breakdown risk. A ratio above 6--8\% may signal ageing equipment requiring replacement. This metric complements unscheduled downtime and MTBF as a total productive maintenance diagnostic.
+\end{ratiobox}
+
+\begin{ratiobox}{Indirect Expense Index}
+\formulalabel
+\[
+\text{Indirect Expense Index} = \frac{\text{Indirect Manufacturing Expenses}}{\text{Direct Manufacturing Expenses}}
+\]
+\deflabel Relates the overhead burden (indirect labour, indirect materials, factory expenses) to the direct productive cost base (direct labour and direct materials), measuring the overhead loading on direct production costs.
+\intlabel A rising indirect expense index indicates that overhead is growing faster than direct production activity—a warning of cost structure deterioration. Benchmarking against industry norms and tracking trends over time reveals whether overhead management is disciplined.
+\end{ratiobox}
+
+\begin{ratiobox}{Reorder Point}
+\formulalabel
+\[
+\text{Reorder Point (ROP)} = (\text{Average Daily Demand} \times \text{Lead Time in Days}) + \text{Safety Stock}
+\]
+\[
+\text{Safety Stock} = Z \times \sigma_d \times \sqrt{\text{Lead Time}}
+\]
+where $Z$ is the service level $z$-score and $\sigma_d$ is the standard deviation of daily demand.
+\deflabel The inventory level at which a replenishment order should be triggered to avoid stockout before the new order arrives, combining expected demand during lead time with a safety buffer sized to the required service level.
+\intlabel The reorder point is the foundational trigger mechanism for continuous review (Q-system) inventory control. Setting it too high creates excess safety stock; setting it too low causes stockouts. Demand variability and lead time reliability are the key parameters.
+\end{ratiobox}
+
+\begin{ratiobox}{On-Time Delivery Ratio (Production)}
+\formulalabel
+\[\begin{aligned}
+\text{On-Time Delivery Ratio} &= \frac{\text{Production Orders Completed by Promised Date}}{\text{Total Production Orders Completed}} \\[4pt]
+                               &\times 100\%
+\end{aligned}\]
+\deflabel Tracks the proportion of internal production orders (manufacturing orders, work orders) that are completed by the planned or promised completion date, measuring the reliability of the production scheduling function.
+\intlabel High on-time production delivery (above 95\%) is a prerequisite for reliable customer delivery commitments. Late completions propagate downstream to distribution delays and customer OTD failures, ultimately affecting revenue recognition and customer satisfaction.
+\end{ratiobox}
