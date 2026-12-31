@@ -1,0 +1,83 @@
+Title: Composing with Mathematics — The mathematics of groove
+Credit: Season One / Episode 04
+Author: Nicolas Couture-Grenier (working script for review)
+Draft date: December 31, 2026
+
+# Episode 04: The mathematics of groove
+= Preserve hit count while changing onset geometry and phase.
+
+## Cold open (00:00–00:30)
+
+.SCREEN — RHYTHM TRACKS
+
+Play a fixed kick with two alternative rim or shaker patterns, then a short evolving example. Show the grid at the moment the listener hears a change.
+
+NARRATOR
+Can we change the groove without changing how many times a sound is played? That's what I want to explore today.
+
+## Rhythm as a mask (00:30–05:00)
+
+.SCREEN — SEQUENCE OPERATOR
+
+Start with binary onset mask R:
+
+    1 0 0 1 0 0 1 0 0 0 1 0
+
+Count four ones and eight zeros. Onsets at indices 0, 3, 6, 10. Cyclic inter-onset distances are 3, 3, 4, 2. Show a simple circular diagram or the linear grid with wraparound.
+
+NARRATOR
+The number of attacks is only one characteristic of a rhythm. The intervals between attacks, their relationship to the beat, and the accents all contribute. A permutation keeps the number of ones constant, but it can completely change where the energy is.
+
+Generate sigma from the existing coordinates. Apply Permute Blocks to R. Then compare tau, and finally their common cube.
+
+    sigma: 0 0 0 1 0 0 0 1 0 0 1 1
+    tau:   0 1 0 0 0 0 0 1 0 1 0 1
+    cube:  0 1 0 1 0 1 0 1 0 0 0 0
+
+Count the hits in each. A sequence of consecutive attacks is not necessarily bad; it may form a pickup or a flourish.
+
+## The reference beat (05:00–11:00)
+
+.SCREEN — GATERUNNER
+
+Create two rhythmic tracks with one visible lane each, one velocity bit per lane. First is kick, second is rim or shaker. At 96 BPM numerator 4, denominator 3, paste into kick:
+
+    1 0 0 1 0 0 1 0 0 1 0 0
+
+Use R then the variations on the rim track. Compare all at the same gain. Leave enough space to hear three subdivisions per beat. Listen to the rim alone, then against the kick.
+
+NARRATOR
+A pattern is syncopated relative to something. Here the kick supplies a reference pulse. A rim hit that coincides with it has a different role from one in between. I can keep this pulse fixed, or I can make it sparser to leave more room.
+
+Move one rhythm's phase fractionally, then restore phase for the comparison. Demonstrate changing the denominator from 3 to 4 in a separate copy: twelve steps now take three beats, not four. Return to 3. Do not call this an isolated permutation comparison, because the pulse relationship changes.
+
+NARRATOR
+I can also make timing a compositional variable. But I prefer to know which change I'm hearing. That's why I only change one thing at a time here.
+
+## Evolving groove (11:00–17:00)
+
+.SCREEN — ORBIT PATCH
+
+Use SwappedOrbitApply with X = R, Y = sigma, operation X. The full result is twelve rows with four hits each: forty-eight attacks in 144 steps. Paste the flattened result into the rim track and set kick repeats to twelve so both tracks last thirty seconds. Show all twelve bars. Listen through the entire cycle.
+
+Compare the first and fourth variations. Try a different fine coordinate; the common cube snapshot is preserved. If the rim overwhelms the pulse, shorten its decay or lower its level. If the geometry is too busy, choose a sparser R rather than adding more complexity.
+
+.SCREEN — ACCENT EXPERIMENT
+
+In a separate copy demonstrate two bits per drum lane. One lane's 0, 1, 2, 3 values mean off through full. If using a two-lane kit, first lane max 3, second max 12, sum 15 for both at full. Do not reinterpret an old binary sequence with changed bit width. Use 1-bit audition for geometry, then set accents by ear or step edit.
+
+NARRATOR
+There's a distinction between picking an onset and deciding how strong it is. I can use a different sequence to control that intensity. A mathematically elaborate rhythm with identical accents can feel flat; a simple rhythm can be compelling if its dynamics work.
+
+## Development and log (17:00–22:00)
+
+.SCREEN — COMBINE WITH THE MELODY
+
+Restore the melodic orbit and bass. Bring the selected rim orbit in after four bars. Listen to the relationship between rim, bass and melody. If it feels crowded, mute the rim on a selected section or simplify the melodic preset. Keep the evidence of the first audition.
+
+NARRATOR
+An algorithm is useful if it helps me make musical decisions. I now have a vocabulary of related rhythms, and I can pick the parts that leave space for the other tracks.
+
+Save fixed pulse, mask, permutation, exact orbit and chosen accents. Export the groove and its unmodified version. Mark the preferred rhythm family for the finale.
+
+> END OF EPISODE 04 <

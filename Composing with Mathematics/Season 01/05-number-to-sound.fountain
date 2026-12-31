@@ -1,0 +1,70 @@
+Title: Composing with Mathematics — From a number to a sound
+Credit: Season One / Episode 05
+Author: Nicolas Couture-Grenier (working script for review)
+Draft date: December 31, 2026
+
+# Episode 05: From a number to a sound
+= Give one source material several harmonic and timbral roles.
+
+## Cold open (00:00–00:30)
+
+.SCREEN — TWO SOUNDS
+
+Play a dry version of the harmonic orbit, then a developed version with a slow sweep and a lower drone. Hold the rhythmic and harmonic events fixed. Use an actual audition from the session.
+
+NARRATOR
+So far most of the changes have been about the sequence. Today I want to make its sound part of the composition. The same event can feel completely different depending on the instrument, register, spectrum and movement.
+
+## A harmonic vocabulary (00:30–07:00)
+
+.SCREEN — GATERUNNER
+
+Open the saved orbit project. Solo the chord-palette track. Review H and the index route from episode three. Show why 5 represents positions 0 and 2, 21 represents 0, 2 and 4. Start with the C-major reference set 7-35.11. Keep the masks rather than calculating each new note separately.
+
+NARRATOR
+A Forte number identifies a pitch-class collection under a particular numbering convention. In my tools a rotation suffix selects a concrete variant. I can use the same mask relationships over another collection. That is interesting precisely because I preserve some symbolic structure but change the interval content.
+
+Choose a second collection in the Forte selector, for example 6-20 with the concrete rotation offered by the app. All the example masks use only the first six positions. Show the actual notes and name the selected variant from the interface. Compare A and B using the same register, gain and synth. If there is a register mismatch, adjust it explicitly and label the comparison. Return to the preferred set.
+
+NARRATOR
+I don't select a collection just because it has some abstract property. I listen for the relationship between chord qualities, and especially what happens when two different voicings are layered.
+
+Choose two positions in H that sound pleasing in alternation. Use a lower bass note from the same collection and a complementary pad register; check actual pitch overlap on the grid. Avoid excessive low-register chords. Record the decision while keeping the underlying matrix or palette.
+
+## Synthesis (07:00–14:00)
+
+.SCREEN — GENERATOR EDITOR
+
+Duplicate the harmonic track in a disposable project, retain exactly the same notes and gate. Start with a simple virtual analog voice, perhaps Slow beating pad, then compare an additive voice or Partial Bank. Use a filter and a longer release for the pad; keep the melodic arp more articulate. Start effects gently. Adjust the level when comparing different timbres.
+
+NARRATOR
+There is a second kind of pattern inside a sound. A waveform, a harmonic spectrum, an envelope, even the trajectory that moves between two spectra can all be described numerically. I can organize time at the level of a phrase or at the level of the timbre.
+
+Demonstrate one available waveshaping or Drive control. Play bypassed, then active at moderate input. Match perceived volume; avoid confusing greater loudness with improvement. If preferred, use a slow low-pass motion before adding distortion; avoid modifying several things at once.
+
+NARRATOR
+The useful question is whether the movement makes the notes more expressive. If the effect erases the original phrasing, I have lost part of what I was trying to create.
+
+## Motion at a larger scale (14:00–20:00)
+
+.SCREEN — AUTOMATION
+
+Enable Develop this track where required. Create a slow, clearly audible filter or drive-mix curve. Set the relevant effect on first. Use a simple rising then returning gesture over twelve bars (48 beats). Set the endpoint to the starting value for a seamless repeating curve. Use the current Automation editor, graph points or value controls. Test live playback and render, comparing the result to the unchanged dry version. If preparation is needed, stop before editing and restart.
+
+NARRATOR
+Automation lets one long gesture connect a series of short notes. Instead of inventing more notes, I can make the sound slowly acquire or lose energy. That's a different dimension of development.
+
+If two tracks are masking each other, try a small complementary motion: as the pad brightens, reduce the arp's level or leave an empty section. Do not choose a large amount of every effect just because it is available.
+
+## A sound family (20:00–24:00)
+
+.SCREEN — PLAYBACK
+
+Play the bass, pad and arp together. Solo each briefly to hear how it contributes. Decide which voice bears the recognizable motif, which provides the sustained harmonic reference, and which provides motion. If the alternative Forte collection was more appealing, audition the whole combination using it.
+
+NARRATOR
+What I want to retain is a relationship across layers: a shared harmonic source with different rhythmic and timbral functions. The arrangement can now develop without every track playing all the time.
+
+Save the dry version and the developed preset, the A4 choice, tuning and concrete Forte designation, generator settings, motion points and any chosen effects. Export a brief WAV to compare. The next episode will assemble these decisions into a piece.
+
+> END OF EPISODE 05 <

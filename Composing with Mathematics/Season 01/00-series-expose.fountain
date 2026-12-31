@@ -1,0 +1,86 @@
+Title: Composing with Mathematics
+Credit: A documentary workshop series — season one
+Author: Development draft for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Series exposé
+= Six recorded desktop workshops following a mathematical idea from the first sequence to a finished musical sketch.
+
+> COMPOSING WITH MATHEMATICS <
+
+.INTRODUCTORY MONTAGE
+
+A few integers become a pattern on a piano roll. The same pattern is rearranged, then unfolds across twelve bars. A bass pulse enters. The timbre gradually changes. A final chord fades.
+
+NARRATOR
+What happens if we compose music by designing the rules that produce it? I want to explore that question, but I also want to make something I actually enjoy listening to.
+
+# The premise
+
+The series documents the process of algorithmic composition: generating a space of possibilities, imposing constraints, listening to the alternatives, retaining a musical idea, and developing it into a piece. The mathematical objects are tools for thinking and for hearing relationships. Each experiment should have an audible question that can be answered without following every formula.
+
+The series is a recorded screen-based workshop, with the creator's voice over the actual working interface. No face camera, instrumental performance, or live audience is necessary. Leave the discoveries and occasional failures visible; trim administrative pauses, avoid overproducing. The narration is a framework, not a claim that the musical outcome is already known.
+
+The audience includes curious electronic musicians, mathematically inclined creators and people who enjoy watching a piece emerge. Start each episode with a short excerpt from that session, captured after the experiment. State its question; reveal just enough math to make the comparison intelligible. Show the software in use, then listen with the viewer.
+
+# Season one: permutations and musical form
+
+## 01 — The same notes, a different piece
+= 15–20 minutes. Establish the representation and the problem of order.
+An eight-attack motif lives inside twelve slots. A rearrangement preserves its inventory while changing rhythm and phrase contour. Sequence Operator provides the transformation; GateRunner makes it audible. Save an original and two variants. Explain bitmasks and distinguish pitches, indices, positions and durations.
+
+## 02 — Families with a common ancestor
+= 20–25 minutes. Show why the new Cycle Generator is more useful than shuffling.
+Two different full cycles share the same cube. Visualize the hierarchy, lock lower-order coordinates, step the finest coordinate, hear changes in the first power and agreement every third power. A formal invariant gives us a compositional constraint. Save maps, coordinates, chosen variants and anchor.
+
+## 03 — Twelve bars that come home
+= 20–25 minutes. Use SwappedOrbitApply as a phrase generator and OrbitApply as an index selector.
+Turn the same motif into a complete orbit; trace the first power through the identity. Then use the orbit to traverse a harmonic palette. Explore the distinction between raw index maps and musical values. Hear what a structured progression can offer that isolated variations cannot.
+
+## 04 — The mathematics of groove
+= 20–25 minutes. Use the same transformations on onset masks and accent patterns.
+Compare fixed hit counts with changing spacing. Layer a deliberately simple anchor against an orbit-derived rim or shaker. Move between triplet and straight subdivisions; discuss phase and hierarchy as musical decisions. Choose a groove by listening rather than equating complexity with quality.
+
+## 05 — From a number to a sound
+= 20–25 minutes. Map the underlying motifs into pitch collections, harmony, synthesis and controlled timbral evolution.
+Build a pad and a bass from the same harmonic material. Compare a known set with a second Forte collection, preserve voicing relationships, use GateRunner's waveshaping and modulation to shape the spectrum. Separate the structural experiment from sound design before combining them.
+
+## 06 — An actual piece
+= 25–35 minutes. Bring the retained material into a 48-bar form and finish it.
+Build an introduction, groove, expanded texture, and return. Use track activation, timing, automation and silence. Export a playable master and an editable project. Reflect on which mathematical relationships survived the process, which choices were aesthetic, and how a viewer can reproduce the work.
+
+# Recurring production structure
+
+## Cold open
+= 15–30 seconds.
+Start with sound. Then identify the one musical problem being investigated.
+
+## Laboratory
+= 3–8 minutes.
+Make the input legible. Define mathematical vocabulary by pointing at data or the grid. Change one parameter at a time. Save the baseline.
+
+## Listening desk
+= 5–12 minutes.
+Alternate A and B at the same loudness. Let at least two cycles play without narration if short, or a complete long cycle. Describe a specific audible difference. Keep one take, reject another, and explain why. If the result is poor, show one useful repair.
+
+## Development
+= 3–10 minutes.
+Give the pattern a musical role in a growing arrangement. Add a second element, or remove one that obscures the relationship. End with a coherent fragment.
+
+## Logbook
+= 1–2 minutes.
+Save the patch or exact input/output, preset, version, tuning, and notes. The description links to the free tools and any example the creator chooses to release. Publish nothing until it has been reviewed. Credit samples, synthesis, compositional assistance and any AI participation accurately.
+
+# Visual and editorial language
+
+Use a stable, readable screen layout; emphasize the selected index or note with the mouse, not a flurry of overlays. Show formulas only when they explain a sound the viewer has already heard. Place voice and desktop audio on separate recording tracks if available. Check levels and system notifications in a short test recording. Prefer a clean hard cut to an elaborate introduction. The viewer should be able to tell when the sound came from the original, a variation, a different synth, or an arrangement.
+
+# The larger purpose
+
+The result is a coherent public record of a method, and a small collection of useful musical materials: patches, sequences, editable projects, pieces and documented decisions. If people use the tools and ask for more, the series could become the basis for a curated pattern collection, workshop or downloadable examples with optional support. Avoid promises about audience size or earnings.
+
+# Season two possibilities
+= Candidates only, to be selected after listening and viewer feedback.
+Permutation group actions on entire chord matrices; polynomial maps with repetition versus permutations; time warping and rhythmic predicates; evolving pitch-class intersections with KComplexExplorer and Stochastic Conductor; NSeqArpKeys as a DAW instrument-control workflow; alternative temperaments and mapping integer patterns into non-12-tone spaces (verify each tool's tuning capability); spectral generations and mathematical audio-reactive visualizations.
+
+> END OF SERIES EXPOSÉ <
