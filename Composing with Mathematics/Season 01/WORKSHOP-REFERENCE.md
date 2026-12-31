@@ -211,7 +211,7 @@ Run from a built checkout. The Combiner is the pairing/enumeration rule; the Ope
 | Recycle / DeBruijn / 2 / 3 | 0 0 0 1 0 1 1 1 |
 | Convolution / Add / 1 2 3 / 4 5 | 13 12 14 |
 
-CantorIntervalBinaryNumber constructs packed patterns via a Cantor-decoded interval and step count: x=8,y=42 decodes to interval +1 and six placements, output 63; x=8,y=19 decodes to interval −1 and four placements, output 240. Decode time order with Bits width −8. Negative x complements the finite window. For basic arithmetic control, also experiment with Min, Max, Distance, GCD, LCM and comparisons (Equal, NotEqual, LessThan, GreaterThan etc. yield 0/1). Avoid RandInt if exact reproducibility is required; record actual output when using it. Most multi-output operations are flattened into one sequence. Mixed Radix should use small, strictly positive nonzero radices in workshops; size is the product.
+For basic arithmetic control, also experiment with Min, Max, Distance, GCD, LCM and comparisons (Equal, NotEqual, LessThan, GreaterThan etc. yield 0/1). Avoid RandInt if exact reproducibility is required; record actual output when using it. Most multi-output operations are flattened into one sequence. Mixed Radix should use small, strictly positive nonzero radices in workshops; size is the product.
 
 Binary sign/width: signed-magnitude digits, positive width MSB-first, negative width reversed, truncation to explicit width, not native JS two's complement. Bitwise logical functions infer width independently per pair. Use explicit universe masks for complements. ProjectBits deposits low compact-selector bits at set positions of reference mask in increasing bit order; distinct from And.
 

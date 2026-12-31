@@ -1,12 +1,12 @@
-Title: Composing with Mathematics — ProjectBits, ShiftBits, ExpandBits, ExpandBitsFill and PermuteBits, CantorIntervalBinaryNumber
+Title: Composing with Mathematics — ProjectBits, ShiftBits, ExpandBits, ExpandBitsFill and PermuteBits
 Credit: Season One / Episode 05
 Author: Working script for Nicolas Couture-Grenier
 Draft date: December 31, 2026
 
-# Episode 05 — ProjectBits, ShiftBits, ExpandBits, ExpandBitsFill and PermuteBits, CantorIntervalBinaryNumber
+# Episode 05 — ProjectBits, ShiftBits, ExpandBits, ExpandBitsFill and PermuteBits
 = Design restricted chord subsets and rhythmic expansions without losing the reference mask.
 
-[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+[[Recording target 20–27 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
 
 ## Cold open (00:00–00:30)
 
@@ -19,9 +19,9 @@ Hear a sparse chord expand into a wider voicing without introducing forbidden po
 NARRATOR
 What if I want to generate a pattern over a restricted group of notes, but keep a larger harmonic field available? ProjectBits gives me a way to express that.
 
-> PROJECTBITS, SHIFTBITS, EXPANDBITS, EXPANDBITSFILL AND PERMUTEBITS, CANTORINTERVALBINARYNUMBER <
+> PROJECTBITS, SHIFTBITS, EXPANDBITS, EXPANDBITSFILL AND PERMUTEBITS <
 
-## Mathematical laboratory (00:30–08:00)
+## Mathematical laboratory — projection, shift, expansion and permutation
 
 .SCREEN — WORKING INTERFACE
 
@@ -37,9 +37,7 @@ Extra selector bits do not create additional slots; use compact selectors.
 
 ShiftBits shifts positions, positive left and negative right.
 
-ExpandBits(5,1)=18 (101 -> 10010); actual source appends a zero after every bit, including the last, so output is 100010 = 34.
-
-Use the latter exact result; ExpandBitsFill(5,1)=51 (110011).
+ExpandBits(5,1)=34 (101 -> 10|00|10 = 100010): append one zero after every bit, including the last. ExpandBitsFill(5,1)=51 (101 -> 11|00|11 = 110011).
 
 Explain trailing zeros and explicit width in Bits.
 
@@ -56,20 +54,20 @@ Projection is not intersection. I use the compact sequence as a selection among 
 
 [[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
 
-## Bonus — CantorIntervalBinaryNumber
+## Rhythmic laboratory — ShiftBits and ProjectBits
 
-.SCREEN — PACKED RHYTHMIC CONSTRUCTION
+.SCREEN — PACKED TIME MASKS
 
-In Combine select CantorIntervalBinaryNumber with Recycle, x=8 and y=42. The Cantor decoder yields iPrime=2, s=6; decode iPrime=2 to interval +1. Starting at pulse 0, six successive positions are set. Packed output = 63; Bits with width -8 yields time-order 1 1 1 1 1 1 0 0.
+Choose a six-slot window with lowest-bit-first time order. Bits(5,-6) = 1 0 1 0 0 0. ShiftBits(5,2)=20; Bits(20,-6) = 0 0 1 0 1 0. Compare both against an unchanged reference kick.
 
-Try x=8 and y=19: the Cantor decoder yields iPrime=1, s=4; interval -1, starts at the last position and places four hits backwards, so packed output 240. Bits with width -8 -> 0 0 0 0 1 1 1 1. Negative x inverts the window's bits. Test wrap and repeated positions with other small codes; save the actual onsets, not just the packed decimal.
+Project the same compact selector 5 onto mask 42 (allowed positions 1,3,5): ProjectBits(5,42)=34. Bits(34,-6) = 0 1 0 0 0 1. PermuteBits(5,3)=3, then ProjectBits(3,42)=10; Bits(10,-6) = 0 1 0 1 0 0.
+
+Use disjoint stencils 21 and 42 to constrain two percussion voices to nonoverlapping slots. Verify 21 AND 42 = 0. Compare the resulting rhythms at the same subdivision rate, using identical timbre and gain.
 
 NARRATOR
-This is another representation of rhythmic construction. I encode an interval and a number of steps in a single parameter, then recover a compact mask over a fixed window. Notice again how I have to decode the packed number in the correct direction before treating it as a time sequence.
+The same restrictions we applied to pitch can also apply to time. Save the orientation and width explicitly, and keep the compact selector separate from the destination stencil.
 
-[[Use the current implementation's Cantor decoder and test these examples before filming. The operation is not the same as a Euclidean distribution.]]
-
-## Musical use case (08:00–20:00)
+## Musical use case — listening and development
 
 .SCREEN — A/B LISTENING AND DEVELOPMENT
 
@@ -88,7 +86,7 @@ Hold the unchanged example long enough for the listener to recognize it. Label t
 NARRATOR
 The advantage is that I can keep the same procedure and change the permitted positions. The same distinction between packed bits and time slots also matters for rhythmic expansion.
 
-## Logbook (20:00–25:00)
+## Logbook — session notes
 
 .SCREEN — SESSION NOTES AND EXPORT
 
