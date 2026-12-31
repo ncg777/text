@@ -1,0 +1,80 @@
+Title: Composing with Mathematics — Bitwise And, Or, Xor, Xnor, Nand, Nor and Implication
+Credit: Season One / Episode 04
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 04 — Bitwise And, Or, Xor, Xnor, Nand, Nor and Implication
+= Use Boolean algebra to control chord density, drum coincidences and arrangement.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play two short masks as different drum-lane or chord streams.
+
+Solo the two then hear their union and exclusive layers.
+
+NARRATOR
+If I have two chord masks, I can ask which pitches they have in common or which ones differ. The exact same idea applies to rhythmic hits and track entrances.
+
+> BITWISE AND, OR, XOR, XNOR, NAND, NOR AND IMPLICATION <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+In Combine use Recycle with x=6 5 3 7, y=3 2 1 7.
+
+Or =7 7 3 7; And=2 0 1 7; Xor=5 7 2 0.
+
+Xnor=2 0 1 7 at those widths.
+
+Nand, Nor and both Implication directions work at the maximum magnitude bit width of each pair, not a fixed drum-kit width.
+
+Demonstrate x=6,y=3: Nand 5, Nor 0, Implication 3, ReverseImplication 6.
+
+For fixed three-bit complement, explicitly use Xor with 7 or a desired universe mask.
+
+Negative operands use signed magnitude with sign product; do not feed negative masks directly into GateRunner's nonnegative lanes.
+
+NARRATOR
+One plus one is two in arithmetic. In a bitmask, that would move a hit to another position. Union does something different: it keeps the original hit.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "6 5 3 7" -y "3 2 1 7" -c Recycle -o Xor
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Compare And (coincident material) and Xor (exclusive material).
+
+Use Or to create ensemble chords, not Add: 1+1=2 creates carry, Or retains lane 0.
+
+For two distinct instruments place first and second lane masks 1 and 2: addition is safe only if disjoint.
+
+Use a reference beat and compare removed vs retained coincidences.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Let's listen to the exclusive version over the original anchor. Is the resulting space interesting, or did we remove too much?
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save intersection and exclusive counterline.
+
+Note density is not preserved in general.
+
+This operation can also control Track Activation B if inputs are legal masks.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 04 <

@@ -1,0 +1,74 @@
+Title: Composing with Mathematics — Sentiment Tracking, TensorFlow Sentiment Prediction and Ternary Defuzzification
+Credit: Season One / Episode 23
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 23 — Sentiment Tracking, TensorFlow Sentiment Prediction and Ternary Defuzzification
+= Let preference guide search without replacing the composer.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Audition several candidate sets without looking at sentiment labels; show one loved, neutral and rejected example after listening.
+
+NARRATOR
+I can mark the collections I like, but I don't want to manually explore every possible combination. A model can help me decide which candidates to audition first.
+
+> SENTIMENT TRACKING, TENSORFLOW SENTIMENT PREDICTION AND TERNARY DEFUZZIFICATION <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Mark +1/0/−1 on concrete sets; omitted/unrated is not equivalent to explicitly neutral.
+
+Use enough varied labels or load a saved personal preset (e.g. fifth if desired), do not overwrite it. CSV export numeric metadata and labels; train built-in TensorFlow model on available labels, inspect training/evaluation stats and separate predictions.
+
+Tanh scores >1/3 attractive, <−1/3 repulsive, inclusive central range neutral.
+
+Plot examples: 0.4→+1, 1/3→0, −0.4→−1.
+
+Distinguish raw score and ternary class; positive predicted sentiment means model preference, not universal consonance.
+
+Save model/weights or preset separately, use same model for later comparison.
+
+Check model predictions for an intersection separately from destination chord if interested in harmonic continuity.
+
+NARRATOR
+The score is continuous and the displayed sentiment is ternary. The labels are my choices, and the prediction is an approximation of those choices.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GUI: sentiment labels, sentiment preset manager, train/evaluate model, exports. CLI matrix uses --predictions-file and optional --scores-file.
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Choose three sets with similar cardinality and compare blindly against an anchor.
+
+See whether the model orders them in a personally meaningful way.
+
+Disagreement is useful feedback; label a small genuinely evaluated batch and compare before/after, without asserting improvement from training loss alone.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Where the model disagrees with my ear, that is information. I'll preserve the model I used, because its predictions will become constraints in the next experiment.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Export predictions and optional scores JSON from available model workflow; preserve model version, actual labels, scores, selected field and a few counterexamples.
+
+With no model yet, use existing saved preset or stop to train; do not invent prediction data.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 23 <

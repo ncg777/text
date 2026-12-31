@@ -1,0 +1,79 @@
+Title: Composing with Mathematics — Trits, TritCons, TritNcons, TritAny, TritSum, Tritwise and PermuteTrits
+Credit: Season One / Episode 06
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 06 — Trits, TritCons, TritNcons, TritAny, TritSum, Tritwise and PermuteTrits
+= Build signed contours, agreement masks and opposing movement rather than treat negative values as notes.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play two versions of a filter or pitch-index contour on identical onset geometry, one describing agreement and one opposition.
+
+NARRATOR
+A binary mask can say whether something happens. With three values I can encode a direction, a hold, or an opposing movement. I want to use that to shape a musical contour.
+
+> TRITS, TRITCONS, TRITNCONS, TRITANY, TRITSUM, TRITWISE AND PERMUTETRITS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Balanced ternary digits -1,0,+1; 5=9-3-1.
+
+Trits(5,3) = 1 -1 -1; negative width reverses.
+
+Example x=1 -1 1 0, y=1 -1 -1 1: TritCons=1 -1 0 0; TritNcons=-1 1 0 0; TritAny=1 -1 0 1; TritMul=1 1 -1 0; TritSum=-1 1 0 1 (per-trit wrapped addition, no carry).
+
+TritAnd=min, TritOr=max, named N-variants negate; TritNany, TritNmul, TritNsum too.
+
+Unary Tritwise Not negates each trit, Abs removes sign, other table-driven unary operations can select positive/zero/negative.
+
+PermuteTrits reorders low trits with the encoded permutation convention.
+
+Start with single digits before packed multi-trit values.
+
+NARRATOR
+Consensus preserves agreement. Negated consensus reverses it. There are several different ways to combine these three-valued streams, each with its own truth table.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "1 -1 1 0" -y "1 -1 -1 1" -c Recycle -o TritCons
+    node dist-tools/cli.js unary-tritwise -s "1 -1 0 2 -2" -o Not
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Interpret -1/0/+1 as down/hold/up for a bounded index walk or as decrease/hold/increase in filter motion.
+
+Use Antidifference with k=3, then Bounce between 0 and 5 if needed.
+
+Convert positions using Apply on a one-hot palette 1 2 4 8 16 32, with a separate binary rhythm to decide attacks.
+
+In GateRunner paste ONLY converted nonnegative masks; alternatively enter mapped normalized automation values manually.
+
+Test agreement vs negated agreement at same note times.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+The output is a contour, not yet music. I need to map it to pitch indices or sound parameters, and keep the timing separate.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save both ternary streams, transformed digits and the explicitly mapped positions.
+
+Log what zero means in each layer: hold in a contour, no new onset in a gate, or neutral sentiment.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 06 <

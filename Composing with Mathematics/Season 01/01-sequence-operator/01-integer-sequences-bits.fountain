@@ -1,0 +1,89 @@
+Title: Composing with Mathematics — Integer Sequences, Bits and GateRunner Pitch-Class Bitmasks
+Credit: Season One / Episode 01
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 01 — Integer Sequences, Bits and GateRunner Pitch-Class Bitmasks
+= How can one number carry an entire chord?
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Start with 1 0 4 2 0 8 16 0 32 4 0 2 and play it with a plain GateRunner voice at 96 BPM, numerator 4, denominator 3.
+
+Show the twelve-slot note grid, then replace one note by 5 to expose a chord.
+
+Return to the baseline.
+
+NARRATOR
+I want to compose with numbers, but the first thing we have to establish is what a number represents. A mask that selects three pitches is not the same object as three successive rhythmic attacks.
+
+> INTEGER SEQUENCES, BITS AND GATERUNNER PITCH-CLASS BITMASKS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Open Sequence Operator Patch.
+
+In Combine set x=13, y=4, combiner Recycle, operation Bits.
+
+Expected 1 1 0 1.
+
+Set y=-4: 1 0 1 1.
+
+Show 13=8+4+1, then explain bit 0 is the rightmost / least significant.
+
+Positive width outputs most significant first; negative width reverses order; width truncates high bits.
+
+Negative x produces signed digits, not two's complement.
+
+Compare Bits with decimal pitch-class masks: the former expands time slots if pasted as a sequence, the latter selects simultaneous pitches.
+
+NARRATOR
+The bit convention is the bridge between the tools. If I change the representation without noticing, I can keep the same numbers and get entirely different music.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "13" -y "4" -c Recycle -o Bits
+    Expected: 1 1 0 1
+    node dist-tools/cli.js combine -x "13" --y=-4 -c Recycle -o Bits
+    Expected: 1 0 1 1.
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+In Rhythm Navigator select binary 4 beats × 4 digits per beat; one hex digit per beat yields the same pulse grid.
+
+Use hex 8 4 2 1 -> 1000 0100 0010 0001.
+
+In GateRunner choose 7-35.11; 13 selects positions 0, 2, 3.
+
+Enter 1 1 0 1 as a one-lane rhythm and compare against playing mask 13 as a chord.
+
+Highlight the incompatible meanings rather than treating one as the other.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I have a compact motif now. The next question is how to bring two streams together without losing their individual character.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save the representation legend: index, time position, packed bit, pitch mask, drum lane mask and track mask.
+
+Save two tiny examples and one original motif.
+
+The next episode turns integer streams into phrase schedules.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 01 <

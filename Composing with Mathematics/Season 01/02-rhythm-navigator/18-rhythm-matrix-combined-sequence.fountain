@@ -1,0 +1,88 @@
+Title: Composing with Mathematics — Rhythm Matrix Generator, Sequence Columns, Adjacent Pair Unions and Combined Drum Sequence
+Credit: Season One / Episode 18
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 18 — Rhythm Matrix Generator, Sequence Columns, Adjacent Pair Unions and Combined Drum Sequence
+= Compose interdependent polyphonic grooves over time.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Show a 3×4 matrix of rhythm cells; each row represents an instrument, each column a musical block.
+
+Listen first to rows independently, then together.
+
+NARRATOR
+A drum pattern is rarely just one line. I want to design several rhythms together, with some constraint on what happens when I place them side by side or play them simultaneously.
+
+> RHYTHM MATRIX GENERATOR, SEQUENCE COLUMNS, ADJACENT PAIR UNIONS AND COMBINED DRUM SEQUENCE <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Use binary numerator1 denominator4 (four pulses per cell) for fast search; 3 rows × 4 columns.
+
+Predicate tree start empty or No-gap interval vector, moderate attempts/retries; add conditions gradually.
+
+Actual implementation tests each cell, union of horizontally adjacent cells in each row including wrap last↔first, and full union down each column.
+
+This is NOT adjacent rows, despite ambiguous README wording. OR union on aligned pulses, not concatenation.
+
+Example hand matrix first row 1000 | 0100 | 0010 | 0001, second 0010 | 0001 | 1000 | 0100, third 0100 | 0010 | 0001 | 1000.
+
+This illustrative matrix is not claimed to satisfy a selected filter.
+
+Compute column 1 union=1110 and first row adjacent union=1100; inspect actual generated matrix constraints.
+
+Sequence Columns 0 1 2 3 0 2 duplicates/reorders whole cells; re-evaluate new adjacencies and boundary.
+
+After generation/Sequence columns, locate extracted cells/rows in the rhythm library; if necessary copy the row's grouped digits into a compatible rhythm. A common column permutation keeps vertical group unions but changes horizontal neighborhood.
+
+NARRATOR
+Each cell is a rhythm. The horizontal neighbor unions and vertical column unions are tested in the same pulse space. This lets me constrain arrangements instead of only isolated patterns.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GUI: Settings > Rhythm Matrix Generator, Sequence columns, then DrumTracks > Combined sequence > Copy. Source: src/utils/matrixSampler.ts, src/utils/combinedDrumSequence.ts
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Assign row chains to kick, snare, hat using Rhythm Picker.
+
+Export combined drum sequence and denominator in lane order; first track LSB.
+
+Toy onsets track1=[0,2], track2=[1,2] over 4 slots -> masks 1 2 3 0 denominator4.
+
+In GateRunner configure same lanes/order and one velocity bit, paste sequence, match BPM and effective steps/beat.
+
+Compare standalone rows and combined.
+
+If using 2 bits per lane convert 1-bit masks explicitly (e.g. full 3 and 12).
+
+Review accents and occupancy; constraints do not bound all simultaneous loudness.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll bring the rows into the sequencer, copy the combined masks and keep the meter and lane order intact. Then any change I hear in GateRunner should be a musical decision rather than a conversion accident.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save matrix original/column route, exact rows, generated combined masks, effective grid, instrument order and exported project.
+
+Keep one source matrix for the piece and transform it in later sections.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 18 <

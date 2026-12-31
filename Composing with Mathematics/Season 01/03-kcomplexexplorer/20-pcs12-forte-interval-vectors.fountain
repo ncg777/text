@@ -1,0 +1,81 @@
+Title: Composing with Mathematics — KComplexExplorer: PCS12, Forte Numbers, Interval Vectors and Z-Relations
+Credit: Season One / Episode 20
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 20 — KComplexExplorer: PCS12, Forte Numbers, Interval Vectors and Z-Relations
+= Choose a harmonic vocabulary by sound and set structure.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play a C-major triad and a darker or unfamiliar collection from the explorer, using up/down/chord audition.
+
+Show note names and actual pitch classes, not just Forte identifiers.
+
+NARRATOR
+Before I choose a chord progression, I want to choose the collection of notes that gives the piece its harmonic color.
+
+> KCOMPLEXEXPLORER: PCS12, FORTE NUMBERS, INTERVAL VECTORS AND Z-RELATIONS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+PCS12 is modulo-12 set of distinct classes, not a registered voicing or a melody.
+
+Inspect 0,4,7 via Identify a PCS, then analyze its actual returned Forte identifier.
+
+Forte base classes group interval structures according to the tool's convention; suffix selects a concrete set; CLI absent suffix .00, don't assume .00 is C major.
+
+Use known 7-35.11 C D E F G A B and explore 6-20 concrete variants.
+
+Interval vector six shortest interval classes; sum=k(k−1)/2. {0,4,7} yields [0,0,1,1,1,0]. Z-related sets share interval vector but are distinct classes; use z-relations 6-z29 or inspect two concrete examples.
+
+Entropy of vector is different from harmonic attractiveness; inspect percentile by cardinality.
+
+Cyclical mean gives a circular center heuristic, undefined/unstable near balanced vectors, not a tonal-function guarantee.
+
+NARRATOR
+A Forte class is a way of describing a pitch-class set. The exact collection and the registered voicing are separate choices. The interval vector describes distance multiplicities.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    KComplexExplorer cli directory: node dist/cli.js identify 0,4,7
+    node dist/cli.js analyze 7-35.11 --json
+    node dist/cli.js z-relations 6-z29
+    node dist/cli.js cyclical-mean 3-11A
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+For each collection use the same GateRunner mask 1 2 4 8 16 32, same synth and register; listen and choose one global field.
+
+Save displayed exact concrete PCS and notes before entering masks.
+
+Audition chord vs ascending sequence; order and register matter.
+
+The set class doesn't specify voicing.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Let's use the same pattern with two collections and listen. A difference that interests me here may become the foundation of an entire piece.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save two analyzed sets, interval vectors, concrete suffixes and a preference note.
+
+Use 7-35.11 as the known control and carry a second field into later episodes.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 20 <

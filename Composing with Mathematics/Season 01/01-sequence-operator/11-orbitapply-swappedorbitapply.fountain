@@ -1,0 +1,85 @@
+Title: Composing with Mathematics — OrbitApply, SwappedOrbitApply and Permutation Orbit
+Credit: Season One / Episode 11
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 11 — OrbitApply, SwappedOrbitApply and Permutation Orbit
+= Use successive powers as a phrase family and a route through a palette.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play an uninterrupted twelve-bar orbit whose final row is the original ordering.
+
+Compare against M repeated twelve times.
+
+NARRATOR
+One permutation gives me a variation. An orbit gives me an entire family. I want to use that family as a larger phrase.
+
+> ORBITAPPLY, SWAPPEDORBITAPPLY AND PERMUTATION ORBIT <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Small demonstration: p=1 2 0.
+
+OrbitApply x=p,y=0 2 1 1, X gives 1 0 2 2 | 2 1 0 0 | 0 2 1 1.
+
+SwappedOrbitApply x=10 20 30,y=p,X gives 20 30 10 | 30 10 20 | 10 20 30.
+
+Every power from p¹ through identity once; arbitrary selectors may repeat.
+
+Permutation Orbit node/CLI returns permutation numbers, not power maps as flattened indices.
+
+Use valid permutation on the corresponding side.
+
+In larger example use M and sigma from prior episode, SwappedOrbitApply gives 144 values, twelve 12-slot blocks.
+
+For OrbitApply x=sigma,y=0 4 8,X returns 36 indices; Apply with x=H (12 chord masks), y=output projects them into chords.
+
+Exact rows in reference.
+
+NARRATOR
+The original material is fixed in SwappedOrbitApply. In OrbitApply the permutation is on the other side, and the selector reads from its successive powers.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "1 2 0" -y "0 2 1 1" -c OrbitApply -o X
+    node dist-tools/cli.js combine -x "10 20 30" -y "1 2 0" -c SwappedOrbitApply -o X
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Paste M orbit in GateRunner at 96 BPM, denominator 3, repeats 1: 30s.
+
+Compare over fixed bass; then map OrbitApply indices into H=5 9 17 21 3 10 18 33 34 42 36 12.
+
+Expand three chord attacks per bar into 12 slots by inserting three zeros per attack, choose gate length separately.
+
+Hear changes when H is fixed versus when it follows the orbit.
+
+If phrase should start at identity, rotate the final whole row to the front.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I can use the resulting indices as a route through a palette. That's how the same orbit can relate a melodic line and a harmonic progression without confusing a chord mask with an index.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save both patches, maps and exact outputs, not just a random seed.
+
+Keep the 144-step motif for the integration chapter; all twelve M rows are distinct in the example, not for every repeated-valued source.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 11 <

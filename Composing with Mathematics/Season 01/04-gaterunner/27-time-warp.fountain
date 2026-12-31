@@ -1,0 +1,90 @@
+Title: Composing with Mathematics — Time Warp, Custom T Expressions, Warp Chunks, Grid Quantize and Track Phase
+Credit: Season One / Episode 27
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 27 — Time Warp, Custom T Expressions, Warp Chunks, Grid Quantize and Track Phase
+= Alter microtiming while preserving pattern duration.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play a steady arpeggiated line and the same line warped; show attacks on the timeline as they bunch then spread.
+
+NARRATOR
+I can keep the order of the notes and change the way time passes between them. That's the experiment today.
+
+> TIME WARP, CUSTOM T EXPRESSIONS, WARP CHUNKS, GRID QUANTIZE AND TRACK PHASE <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Time Warp works on normalized T from0 to1 inside chunks.
+
+Identity T; T*T maps early intervals shorter and late intervals longer (onset times bunch near start, spacing increases).
+
+For illustrative normalized attacks 0,.25,.5,.75 map to 0,.0625,.25,.5625. 100% curve, amount blend linear with identity; 50% t=.25 becomes .15625.
+
+Try sqrt(T) for opposite spacing, check valid syntax preview.
+
+Grid Quantize only when warp amount >0, compare Off vs substep.
+
+Warp note lengths toggles mapping of gate ends; positive clipped duration remains.
+
+Warp Chunks repeats mapping inside subdivisions; compare 1 vs 2/4 chunks.
+
+Phase applies after time warp and snap; articulation timing offsets after phase, activation checks final onset.
+
+Nonmonotonic curves may reorder attacks; invalid/nonfinite expressions fall back to identity.
+
+Do not confuse duration-preserving warp with changing BPM, denominator or sample playback speed.
+
+NARRATOR
+The warp maps normalized positions inside a chunk. It changes local spacing without changing the total length. A separate control determines whether the gate ends move too.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GateRunner > Time Warp > Custom: T; T*T; sqrt(T) (verify expression accepted); compare 0/50/100%.
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Apply T*T only to arp, keep bass and groove straight.
+
+Compare entire phrase at 0%,50%,100%.
+
+Try smaller chunks for local acceleration/deceleration-like gestures, choose one for section contrast.
+
+Keep gates unwarped for first experiment, then compare Warped note lengths ON.
+
+Use gate/tails intentionally so notes don't mask geometry.
+
+Check actual schedule and render; test if export matches preview.
+
+Use small fractional phase after choosing warp; preserve reference track.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll warp just one voice against the reference pulse. If the relationship becomes expressive, I'll keep it for a selected section rather than using it everywhere.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save formula exactly, amount, chunks, quantize, gate mapping and phase with app version.
+
+Compare dry straight and warped exports at same BPM/length.
+
+Record perceived temporal motion.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 27 <

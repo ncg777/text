@@ -1,0 +1,78 @@
+Title: Composing with Mathematics — Canonical Contour, Shadow Contour, Isomorphism, Agglutination and Rhythm Relations
+Credit: Season One / Episode 13
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 13 — Canonical Contour, Shadow Contour, Isomorphism, Agglutination and Rhythm Relations
+= Distinguish onset geometry, its contour and its equivalence classes.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Loop a rhythm and a rotated version over a fixed kick.
+
+Then play them without the kick.
+
+Which changes only phase and which changes geometry?
+
+NARRATOR
+Two rhythms can have a very similar shape and yet feel different when I move them against a fixed beat. I want to separate that geometry from the phase.
+
+> CANONICAL CONTOUR, SHADOW CONTOUR, ISOMORPHISM, AGGLUTINATION AND RHYTHM RELATIONS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Use 10010010 (onsets 0,3,6) and rotations on 8 pulses. IOIs 3,3,2.
+
+Canonical contour and shadow canonical contour summarize different sequences under the selected invariances; inspect both in Analysis.
+
+Toggle circular vs linear, rotation invariant and reflection invariant one at a time; do not infer equivalence of phase-sensitive grooves from shape equivalence.
+
+Test Shadow-contour isomorphic predicate and use Predicate Explain tree on accepted/rejected examples.
+
+Relations browser explores subsets, supersets and overlaps within current library, not all possible masks.
+
+Generate a small compatible library, run Agglutinate pairs to concatenate segments with compatible signatures and re-test constraints; compare segment boundary and longer cycle.
+
+Record actual output and retention.
+
+NARRATOR
+The contour settings tell the program which variations it will treat as equivalent. They don't tell me that all those variations have the same musical function.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    npx rhythm-navigator enumerate --mode binary --numerator 2 --denominator 4 --predicates isomorphic --max-results 10
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Assign two related rhythms from Relations to drum tracks.
+
+Use sparse subset for kick, superset or exclusive difference for higher percussion; test cancellations in episode 17.
+
+Compare canonical representatives without pulse, then with anchored beat.
+
+Agglutinate an A/B pair and listen for changed wrap distances at the join; no guarantee that predicate success persists under arbitrary concatenation.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Relations and agglutination let me build on patterns I've already found. I'll keep the phase when it matters and check the join when I concatenate.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save a rotation pair, a reflection pair and a longer agglutination with meter/predicate options, plus a note when rotation was musically significant.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 13 <

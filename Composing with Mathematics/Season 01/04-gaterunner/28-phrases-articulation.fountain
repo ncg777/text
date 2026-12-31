@@ -1,0 +1,86 @@
+Title: Composing with Mathematics — Phrases, Conditional Alternatives, Articulation, Ties, Slides and Step Locks
+Credit: Season One / Episode 28
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 28 — Phrases, Conditional Alternatives, Articulation, Ties, Slides and Step Locks
+= Introduce phrase-scale variation without losing deterministic structure.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play a recurring motif with an alternate response every second repeat and an articulated fill.
+
+Show that later sections stay aligned.
+
+NARRATOR
+I want recurring material to have recognizable statements and responses. Phrase variation gives me a way to retain the identity of a pattern while changing some of its repetitions.
+
+> PHRASES, CONDITIONAL ALTERNATIVES, ARTICULATION, TIES, SLIDES AND STEP LOCKS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Enable Develop this track.
+
+Capture original and permutation variant as named phrases.
+
+Add sections in bars/beats; explicit sections supersede track repeats; section repeats default phrase to fill duration, alternatives fit original slot (truncate or leave space).
+
+Every N means repetitions N,2N... reset each section; First only, Fill only and Chance combine; last matching alternative wins.
+
+Seed stabilizes choices with matching identities.
+
+Set Every2 alternate, then Fill only on final marked fill.
+
+Use Articulation scope All phrases vs individual phrase, step indices zero based unlike note grid.
+
+Test Velocity override, Gate×, Duration beats, tie same pitch touching/overlapping, slide mono only, signed timing offset, conditions for existence and per-step locks (fresh parameters per attack).
+
+Cut vs Carry boundaries; B inactive chunks block ties and clip gates.
+
+NARRATOR
+A conditional alternative, a change in velocity and a tie are three different decisions. Each one affects a different part of the musical event.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GateRunner > Phrases and Articulation; Teach Cut, Carry, Every N, First only, Fill only, Chance, scope, step locks.
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Take M and one cycle variant; make 4-bar phrases with repeats or captured sequences, then 12-bar section.
+
+Add an answer on Every2; keep same rhythmic skeleton but modify articulation in one phrase.
+
+Set one pluck brightness lock, one ghost accent and a tie over a repeated pitch; compare changed envelope vs actual onset difference.
+
+Avoid expecting drums to tie like notes; use choke/retrigger.
+
+Listen with a fixed seed twice, then compare another seed explicitly.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll keep the underlying family intact, then add a few articulations that I can actually hear. The point is a phrase with character, not an accumulation of switches.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save phrase bank, section map, conditions, seed, note indices and lock targets.
+
+Export MIDI plus WAV and explain what MIDI does not carry.
+
+Keep pre-development baseline.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 28 <

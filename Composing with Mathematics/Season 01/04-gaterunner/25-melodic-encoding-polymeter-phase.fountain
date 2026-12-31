@@ -1,0 +1,86 @@
+Title: Composing with Mathematics — GateRunner: Melodic Encoding, Drum Velocity Masks, Polymeter and Track Phase
+Credit: Season One / Episode 25
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 25 — GateRunner: Melodic Encoding, Drum Velocity Masks, Polymeter and Track Phase
+= Translate harmonic and rhythmic material into a playable multi-track instrument.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play three roles from prior chapters: chord pad, bass derived from same field and drum matrix row.
+
+Show exact masks and piano/drum roll.
+
+NARRATOR
+Now I'm bringing the results of the other tools into GateRunner. The first task is to make sure all the different representations agree.
+
+> GATERUNNER: MELODIC ENCODING, DRUM VELOCITY MASKS, POLYMETER AND TRACK PHASE <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Set global Forte and A4 via Inspector.
+
+Correct position mapping: one-hot powers select pitch positions; shifted mask may extend to higher scale octave; no attack if zero, tails can continue.
+
+Match global collection and KComplexExplorer polychord packing.
+
+For drums configure lane order and velocity bits; 1-bit first/second masks 1,2; 2-bit full 3,12 combined15.
+
+From Rhythm Navigator use actual combined denominator and track order.
+
+GateRunner Numerator = quarter-note beats/bar; denominator = steps per quarter.
+
+Pattern duration steps*60/(BPM*denominator).
+
+Compare denominator3 triplets vs4 sixteenths at same BPM.
+
+Track Phase 0..1 shifts by fraction of step, wraps within pattern, not delay.
+
+Longest track determines song loop; shorter tracks end after repeats unless section arrangement or repeat fills length.
+
+NARRATOR
+Track timing has more dimensions than the tempo. Subdivisions, pattern length, gate length and phase each affect the placement of events.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GateRunner Help: Melodic encoding & note grid, Drum lanes & velocity masks, Track timing, level & glide.
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Build a separate 12-step arp at denom3 plus 16-step drum loop at denom4, each 4 beats.
+
+Then compare 12-step at denom4 (3 beats) paired with 16 at denom4 (4 beats), repeat enough to observe the 12-beat common timeline, using matching lengths or explicit repeats.
+
+Check schedule, keep per-track gate versus fixed gate clear, choose balance.
+
+Add fractional phase to arp and restore; listen for change against kick.
+
+Use same pattern with two octave shifts and distinct note lengths to establish roles.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll give each voice a clear register and function. This lets me hear the interaction between the harmonic material and the rhythmic matrix.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save project with actual track lengths, denominator, phase, voice register, velocity configuration and A4.
+
+Wave preview and MIDI export should be checked rather than inferred.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 25 <

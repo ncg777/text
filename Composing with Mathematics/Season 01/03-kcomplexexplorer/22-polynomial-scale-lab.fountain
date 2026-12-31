@@ -1,0 +1,80 @@
+Title: Composing with Mathematics — Polynomial Scale Lab, Distinct Prefix and Full Permutation
+Credit: Season One / Episode 22
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 22 — Polynomial Scale Lab, Distinct Prefix and Full Permutation
+= Generate upper-bound collections with arithmetic modulo twelve.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Hear a generation order, then ascending sorted scale, then a chord over a subset.
+
+Show the same pitch classes behaving differently when ordered.
+
+NARRATOR
+We can generate a scale from the successive outputs of a polynomial modulo twelve. I want to hear the generation order and the actual collection separately.
+
+> POLYNOMIAL SCALE LAB, DISTINCT PREFIX AND FULL PERMUTATION <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+In Polynomial Scale Lab set integer coefficients through degree 6, initially P(x)=5x mod12: sequence 0,5,10,3,8,1,6,11,4,9,2,7 (full permutation because gcd(5,12)=1).
+
+Choose k=6; prefix 0,5,10,3,8,1, sorted {0,1,3,5,8,10}.
+
+Compare P(x)=x² mod12: first four 0,1,4,9 distinct, full twelve repeats (0,1,4,9,4,1,0,1,4,9,4,1).
+
+Distinct Prefix validates first k only; Full Permutation checks all 12.
+
+Hear sequence and scale separately.
+
+Apply valid set as explorer upper bound; use actual Forte identifier.
+
+Contrast with Sequence Operator Polynomial P(x) that samples positions modulo source sequence length, supports coefficients through cubic and allows repeated/skipped positions.
+
+NARRATOR
+A distinct prefix is a weaker condition than a full permutation of all twelve pitch classes. A polynomial can produce a useful initial collection even if it eventually repeats.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GUI: Polynomial Scale Lab > Distinct prefix / Full permutation > Use collection as upper bound. Reference source: src/PolynomialScaleGenerator.tsx
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Use two small generated scales as harmonic alternatives.
+
+Keep same sequence of ordinal indices (or same bitmasks when cardinalities match) and audition with GateRunner.
+
+Note that octave mapping and relative pitches differ even with same index pattern.
+
+Try a curated preset or Surprise me only after manually verifying one simple rule; save coefficients and validation mode.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Once I have a collection I like, I can use it as the upper bound for further searches. I'll save the rule as well as the pitch classes.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save the generated order, sorted pitch classes, k and concrete Forte.
+
+Choose one field for the matrix episode.
+
+Keep 12-TET clear; this is not arbitrary temperament generation.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 22 <

@@ -1,0 +1,88 @@
+Title: Composing with Mathematics — Automation, Vector LFOs, Waveshaper, Tanh Drive, Sidechain Compressor and Dub Returns
+Credit: Season One / Episode 30
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 30 — Automation, Vector LFOs, Waveshaper, Tanh Drive, Sidechain Compressor and Dub Returns
+= Compose motion on several timescales and preserve the clarity of the mix.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play one dry render followed by the same phrase with evolving spectrum and a subtle return; use an A/B matched for loudness.
+
+NARRATOR
+A static instrument can make an interesting sequence feel repetitive. I want to use motion at the scale of a note, a phrase and the entire piece.
+
+> AUTOMATION, VECTOR LFOS, WAVESHAPER, TANH DRIVE, SIDECHAIN COMPRESSOR AND DUB RETURNS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Enable Develop this track and targeted effect.
+
+Timeline Automation uses song beats or beats since attack, linear/smooth/step curves; shared returns use song time, last connected curve wins.
+
+Use cyclic Difference contour from episode07 mapped into legal normalized motion; manually place points at beats, equal endpoints if looping.
+
+Vector LFO routes axis offset, shape/phase/tempo sync, bipolar/unipolar; earlier LFO can modulate later LFO phase with FM index cycles (not Hz), nonzero route/depth and distinct configs.
+
+Waveshaper/Tanh Drive test bypass then moderate mix/input; if coefficient target supported enable active shape.
+
+Sidechain compressor selects key after effects/fades/mute, target dry gain reacts, sends independent.
+
+Test key audible then muted and release; don't infer sidechain on wet bus.
+
+Dub return for shared space, per-hit send locks vs dry level.
+
+Master Pulse optional linked amplitude modulation over final mix; keep subtle.
+
+Explain note-level mod, song-time automation and return clock as different scales.
+
+Some settings use prepared render path; stop/restart after edits.
+
+Use current graph layout rather than assuming unreleased interface changes.
+
+NARRATOR
+LFOs, motion curves, per-event locks and shared returns have different clocks and different roles. I'll start with one clear gesture and build carefully.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GateRunner Help: Automation & graph editing, Vector LFOs, Waveshaper & Tanh Drive, Routing & dub returns. README 2026.12.24 for sidechain and drive automation.
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Create a slow filter rise/return across 48 beats, alternate vector LFO motion and one brief drive gesture on arp.
+
+Enable mild sidechain from kick to pad, compare audible level/dynamics.
+
+Shape echo/reverb tail and lower conflicting track levels.
+
+Change one dimension per audition, keep headroom.
+
+Export WAV, inspect playback and rendered transitions; MIDI preserves notes/timing but not those effects or internal A4 tuning.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I want the groove and harmony to remain audible. I'll match levels, check the actual rendered sound, and keep only the movement that helps the piece.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save curve control names, points/clock, LFO route, sidechain key and mix settings, dry/developed versions.
+
+Pick what supports the arrangement; avoid unnecessary effects just to demonstrate them.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 30 <

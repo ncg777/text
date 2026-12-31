@@ -1,0 +1,85 @@
+Title: Composing with Mathematics — Rhythm Navigator: Binary, Octal, Hex, Enumeration and Stochastic Sampling
+Credit: Season One / Episode 12
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 12 — Rhythm Navigator: Binary, Octal, Hex, Enumeration and Stochastic Sampling
+= Explore a search space while preserving temporal interpretation.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play two four-beat rhythm patterns using the same kit.
+
+Show how each is written in binary and hex.
+
+Let the viewer hear the difference before looking at metrics.
+
+NARRATOR
+Rhythm Navigator gives me a way to search for rhythmic candidates, rather than starting with an empty drum grid every time.
+
+> RHYTHM NAVIGATOR: BINARY, OCTAL, HEX, ENUMERATION AND STOCHASTIC SAMPLING <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Digits per beat differ from subdivisions: bits per digit binary=1, octal=3, hex=4, MSB first.
+
+Hex numerator4 denominator1 is 16 bits and four beats; binary denominator4 matches it.
+
+Octal denominator1 is triplet subdivisions. 8 4 2 1 hex -> 1000 0100 0010 0001, onsets 0,5,10,15.
+
+In Settings choose binary numerator=2 denominator=4 (8 pulses), set onset min/max 3, retention 100%, no predicates; expect C(8,3)=56 phase-sensitive raw masks before any representative/dedup rules.
+
+Enumerate with explicit caps removed for completeness.
+
+Then switch to hex length 16 or longer and Sample, set attempt/results limits, watch worker status; sample is not exhaustive or uniform over unique accepted results.
+
+Use retention as probabilistic pruning, not threshold of musical quality.
+
+NARRATOR
+The choice of binary, octal or hexadecimal changes how I group the pulses. The musical subdivision depends on both that choice and the digits per beat.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    npx rhythm-navigator enumerate --mode binary --numerator 2 --denominator 4 --max-results 10
+    npx rhythm-navigator sample --mode hex --numerator 4 --denominator 1 --max-results 5
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Sort/search Generated Rhythms, inspect analysis, density, circular IOIs and syncopation.
+
+Use Rhythm Picker on kick and rim; same BPM and note strength.
+
+Add octal variation as a different subdivision clock and compare phase over multiple bars.
+
+Save project JSON, export MIDI for timing and WAV for sound.
+
+If no candidates, loosen predicates or onset limits rather than increase attempts blindly.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll keep a small complete search for understanding, and use sampling when the space becomes too large. Then I can audition the results in context.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Record mode, meter, exact grouped string and decoded onsets.
+
+Keep an 8-pulse test and a 16-pulse four-beat example for later.
+
+No need for huge enumeration on stream.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 12 <

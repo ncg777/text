@@ -1,0 +1,81 @@
+Title: Composing with Mathematics — Pulsations, XOR Circular Convolution and Rhythm Scaling
+Credit: Season One / Episode 17
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 17 — Pulsations, XOR Circular Convolution and Rhythm Scaling
+= Generate grooves from blocks and rhythmic impulses rather than random hits.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play a carrier, its shifted duplicate, then XOR convolution.
+
+Show cancelled overlaps with a simple grid.
+
+NARRATOR
+Instead of inventing hits one at a time, I can define a composition of durations, then place attacks at its heads or tails. Or I can use an impulse to transform a carrier rhythm.
+
+> PULSATIONS, XOR CIRCULAR CONVOLUTION AND RHYTHM SCALING <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Pulsations: compositions sum to pulse length; head/tail placements, duration step and multiples select attacks.
+
+In binary numerator2 denominator4, composition 4 4, head/tails H T, durations 1, multiples 1 -> 1000 0001 (positions0,7).
+
+Compare H H -> 1000 1000.
+
+For XOR Circular Convolution carrier 1100 impulse 1100 -> 1010; carrier 1010 impulse 0100 -> 0101.
+
+Convolution is mod2 sum of products, equivalently XOR of shifted copies; ordinary Sequence Operator Convolution adds numeric outputs instead.
+
+Scale rhythm inserts empty pulses between original positions, length multiplied, then wrapper pads shorter input to max length, not LCM repeating.
+
+Choose equal lengths initially; inspect new totalBits and grouping after scaling.
+
+NARRATOR
+With XOR convolution, overlapping shifted copies can cancel. That's very different from adding their values. I can use the cancellation to get a new kind of answer pattern.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    MCP convolve_rhythms {mode:"binary",carrier:"1100",impulse:"1100",denominator:4,carrierScale:1,impulseScale:1}
+    MCP build_pulsations {mode:"binary",numerator:2,denominator:4,composition:"4 4",headTails:"H T",durations:"1",multiples:"1"} (confirm schema in host)
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Use carrier as kick or rim groove; impulse's multiple hits create rhythmic echoes with cancellation.
+
+Change impulse from identity to delayed hit, then multi-hit.
+
+Test one actual 16-step result and assign to a percussion lane.
+
+Compare H/T pulsation to convolution-derived answer.
+
+At a fixed meter set compatible digits/beat; if scale increases cycle length, explicitly choose whether to extend duration or increase subdivisions.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Now I have a few methods for constructing a groove. Next I want several instruments to have a relationship with one another and with neighboring sections.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Keep original carrier/impulse, scales, output and chosen meter.
+
+Send only the output mask to GateRunner after decoding; one-lane or combined-lane examples later.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 17 <
