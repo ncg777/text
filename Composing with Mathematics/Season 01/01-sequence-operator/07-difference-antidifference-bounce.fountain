@@ -1,0 +1,81 @@
+Title: Composing with Mathematics — Difference, Antidifference, Cyclical Difference, Bounce, Modulo, Signs and HardThreshold
+Credit: Season One / Episode 07
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 07 — Difference, Antidifference, Cyclical Difference, Bounce, Modulo, Signs and HardThreshold
+= Separate a melodic contour from its absolute pitch field.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play a small ordinal walk, then the same signed changes starting from another pitch.
+
+Let the return or drift be heard.
+
+NARRATOR
+When I look at a melodic line, I can think about absolute positions, or about the changes between those positions. That gives me two different ways of composing it.
+
+> DIFFERENCE, ANTIDIFFERENCE, CYCLICAL DIFFERENCE, BOUNCE, MODULO, SIGNS AND HARDTHRESHOLD <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Input 0 2 7 5 3 4 9 5 to Cyclical Difference, expected 2 5 -2 -2 1 5 -4 -5, sum zero.
+
+Difference omits wrap; Antidifference starts at k and reconstructs cumulative positions; for cyclic reconstruction inspect output length and drop duplicate closure if using ordinary Antidifference.
+
+Signs extracts direction.
+
+Bounce folds signed indices into 0..limit (positive limit) instead of wrapping.
+
+Modulo wraps; HardThreshold zeroes x only when abs(x)>abs(y).
+
+IterateBetween emits x up to but excluding y.
+
+Use x=0 4,y=4 -4 to see directional ramps.
+
+NARRATOR
+Cyclical differences include the move back to the beginning. Their sum is zero. The result can control a gesture that returns to its starting point.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js cyclical-difference -s "0 2 7 5 3 4 9 5"
+    node dist-tools/cli.js combine -x "-2 -1 0 1 2 3 4 5 6 7" -y "5" -c Recycle -o Bounce
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Use a starting offset and cumulative contour to generate legal pitch positions.
+
+Apply the resulting index list to one-hot masks in the chosen Forte field.
+
+Compare modular wrap with Bounce across 0..5: the former jumps around a boundary, the latter folds.
+
+For a modulation example normalize the bounded positions to a filter range, manually enter graph points at beat positions, check units.
+
+Keep same pattern clock and gate.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Wrapping and reflecting at a boundary have very different consequences for the shape. I'll compare them without changing the rhythm.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save paired original/reconstructed contour and a small table of position indices vs pitch masks.
+
+Avoid interpreting a negative ordinal as a rest unless explicitly doing so.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 07 <

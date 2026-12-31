@@ -1,0 +1,82 @@
+Title: Composing with Mathematics — Constrained Pitch-Class Matrix, Hamming Distance, Stiffness, Stasis and Polychord Bitmask
+Credit: Season One / Episode 24
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 24 — Constrained Pitch-Class Matrix, Hamming Distance, Stiffness, Stasis and Polychord Bitmask
+= Generate a single harmonic source for chords, bass, arpeggios and variations.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play a 2×4 or 3×4 matrix as related chord strands and then as a stacked polychord.
+
+Highlight rows and columns as the music progresses.
+
+NARRATOR
+I want one harmonic source for the piece: not only a list of attractive chords, but a matrix whose different voices and combinations have relationships.
+
+> CONSTRAINED PITCH-CLASS MATRIX, HAMMING DISTANCE, STIFFNESS, STASIS AND POLYCHORD BITMASK <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+With preferred upper bound and saved predictions, start small (2 rows,4 columns,3 notes per cell) in Generate Matrix.
+
+Candidate cells must be attractive, as must union of every forward pair of cells within each row (not only adjacent), and full vertical column union.
+
+Stiffness biases adjacent nonzero Hamming moves using exp(−βd), whereas exact repeats have separate stasis weight.
+
+Hold model, bounds and seed fixed when using CLI; compare stiffness 0 vs1.5, stasis 0.1 vs0.5; changing parameters affects sampling and may yield infeasible search.
+
+In visual board inspect column union and confidence, lock favorite cells and Repair Matrix, Undo if needed.
+
+Drag/rotate entire rows/columns, Save variation, restore and send to Polychord bitmask; preserve original. A whole common column permutation preserves all forward pair union checks (union symmetric) and column union membership, but changes adjacencies/Hamming trajectory; row permutations change register layering but preserve column unions.
+
+Repair after arbitrary cell mutation.
+
+NARRATOR
+We can constrain the cells, the unions within each row and the whole column unions. Stiffness influences the changes between neighboring cells; stasis governs exact repetition separately.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist/cli.js generate-matrix --upper-bound 7-35.11 --rows 2 --columns 4 --notes 3 --predictions-file ./predictions.json --scores-file ./scores.json --stiffness 1.5 --stasis-weight 0.1 --seed 1234
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Polychord panel uses a global scale with k positions; each successive token in a column is shifted by i*k bits.
+
+Toy k=7, low chord mask5, high mask3 gives 5+3*128=389.
+
+Actual source silently skips pitch classes outside selected scale, so verify every cell within it; GateRunner must use same concrete set and enough pitch range.
+
+Convert or export selected rows for bass/arp separate from packed columns; compare packed pad and separate voices.
+
+Choose matrix by ear, not confidence alone.
+
+Move entire rows for new voicing, whole columns for new progression, preserve original and route.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+The matrix can produce a low strand, a middle arpeggio and a stacked chord. By changing complete rows or columns I can create variations without forgetting the original harmonic material.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save TSV Forte matrix, raw PCs, model/predictions, seed/settings, column union checks, row/column order, each polychord line and GateRunner preset.
+
+Keep the same source matrix throughout the final piece.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 24 <

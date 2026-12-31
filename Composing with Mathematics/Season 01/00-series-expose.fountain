@@ -1,86 +1,151 @@
 Title: Composing with Mathematics
-Credit: A documentary workshop series — season one
+Credit: Expanded series exposé — Season One
 Author: Development draft for Nicolas Couture-Grenier
 Draft date: December 31, 2026
 
-# Series exposé
-= Six recorded desktop workshops following a mathematical idea from the first sequence to a finished musical sketch.
+# The premise
+= A documented process of algorithmic composition, from representation and mathematical operations to harmonic and rhythmic matrices, orchestration, sound design and finished music.
 
-> COMPOSING WITH MATHEMATICS <
+.SCREEN — COLD OPEN
 
-.INTRODUCTORY MONTAGE
-
-A few integers become a pattern on a piano roll. The same pattern is rearranged, then unfolds across twelve bars. A bass pulse enters. The timbre gradually changes. A final chord fades.
+A short excerpt from an actual finished experiment. Four working surfaces: Sequence Operator transforms a pattern, Rhythm Navigator searches a library and generates a matrix, KComplexExplorer navigates and scores pitch-class sets, GateRunner turns their relationships into music. The sound is the through line.
 
 NARRATOR
-What happens if we compose music by designing the rules that produce it? I want to explore that question, but I also want to make something I actually enjoy listening to.
+I want to show how I compose using mathematical structures. I want to be able to explain where a piece comes from: the choices of notes and rhythms, the way we transform them, how they interact, and ultimately the decisions that make the music worth listening to.
 
-# The premise
+# Editorial approach
 
-The series documents the process of algorithmic composition: generating a space of possibilities, imposing constraints, listening to the alternatives, retaining a musical idea, and developing it into a piece. The mathematical objects are tools for thinking and for hearing relationships. Each experiment should have an audible question that can be answered without following every formula.
+This is a series of recorded desktop sessions, designed to work without a live audience or a camera pointed at the presenter. The host speaks over the applications and records the audio. It is not necessary to perform on a keyboard. A technical term belongs in an episode title when it identifies a central idea; the accompanying question should be understandable to a musician who has not encountered it before.
 
-The series is a recorded screen-based workshop, with the creator's voice over the actual working interface. No face camera, instrumental performance, or live audience is necessary. Leave the discoveries and occasional failures visible; trim administrative pauses, avoid overproducing. The narration is a framework, not a claim that the musical outcome is already known.
+The four applications have distinct roles. Sequence Operator provides numerical representations, combiners, operations, index maps and transformations. Rhythm Navigator explores and constrains onset geometry, rhythm matrices, pulse constructions and rhythm-driven integer sequences. KComplexExplorer provides 12-TET pitch-class collections, set relations, preference modeling and constrained harmonic matrices. GateRunner materializes musical patterns, controls when instruments play, reshapes time and transforms sound. None alone describes the whole process. Bring the receiving application into each part early so the listener hears the mathematical concept become a musical decision.
 
-The audience includes curious electronic musicians, mathematically inclined creators and people who enjoy watching a piece emerge. Start each episode with a short excerpt from that session, captured after the experiment. State its question; reveal just enough math to make the comparison intelligible. Show the software in use, then listen with the viewer.
+The mathematics supplies constraints, relationships, and a search space. It does not dictate musical taste. Treat the examples as experiments, not as demonstrations with predetermined aesthetic successes. The same source harmonic matrix should be retained and reused where appropriate; rhythm layers and their alignment have similarly traceable origins. Reorganizing rows, columns and phrase routes is a musical decision. Record the new relationships, not simply the output audio.
 
-# Season one: permutations and musical form
+# Season structure
 
-## 01 — The same notes, a different piece
-= 15–20 minutes. Establish the representation and the problem of order.
-An eight-attack motif lives inside twelve slots. A rearrangement preserves its inventory while changing rhythm and phrase contour. Sequence Operator provides the transformation; GateRunner makes it audible. Save an original and two variants. Explain bitmasks and distinguish pitches, indices, positions and durations.
+## Part I — Sequence Operator (11 episodes)
 
-## 02 — Families with a common ancestor
-= 20–25 minutes. Show why the new Cycle Generator is more useful than shuffling.
-Two different full cycles share the same cube. Visualize the hierarchy, lock lower-order coordinates, step the finest coordinate, hear changes in the first power and agreement every third power. A formal invariant gives us a compositional constraint. Save maps, coordinates, chosen variants and anchor.
+### 01 — Integer Sequences, Bits and GateRunner Pitch-Class Bitmasks
+= How can one number carry an entire chord?
 
-## 03 — Twelve bars that come home
-= 20–25 minutes. Use SwappedOrbitApply as a phrase generator and OrbitApply as an index selector.
-Turn the same motif into a complete orbit; trace the first power through the identity. Then use the orbit to traverse a harmonic palette. Explore the distinction between raw index maps and musical values. Hear what a structured progression can offer that isolated variations cannot.
+### 02 — Recycle, Divisive, Product, SwappedProduct, Merge and Append
+= What changes when two streams share a clock, or take turns?
 
-## 04 — The mathematics of groove
-= 20–25 minutes. Use the same transformations on onset masks and accent patterns.
-Compare fixed hit counts with changing spacing. Layer a deliberately simple anchor against an orbit-derived rim or shaker. Move between triplet and straight subdivisions; discuss phase and hierarchy as musical decisions. Choose a groove by listening rather than equating complexity with quality.
+### 03 — Triangular, SwappedTriangular, Mixed Radix and Apply
+= Can combinatorial enumeration become a controllable progression?
 
-## 05 — From a number to a sound
-= 20–25 minutes. Map the underlying motifs into pitch collections, harmony, synthesis and controlled timbral evolution.
-Build a pad and a bass from the same harmonic material. Compare a known set with a second Forte collection, preserve voicing relationships, use GateRunner's waveshaping and modulation to shape the spectrum. Separate the structural experiment from sound design before combining them.
+### 04 — Bitwise And, Or, Xor, Xnor, Nand, Nor and Implication
+= Use Boolean algebra to control chord density, drum coincidences and arrangement.
 
-## 06 — An actual piece
-= 25–35 minutes. Bring the retained material into a 48-bar form and finish it.
-Build an introduction, groove, expanded texture, and return. Use track activation, timing, automation and silence. Export a playable master and an editable project. Reflect on which mathematical relationships survived the process, which choices were aesthetic, and how a viewer can reproduce the work.
+### 05 — ProjectBits, ShiftBits, ExpandBits, ExpandBitsFill and PermuteBits, CantorIntervalBinaryNumber
+= Design restricted chord subsets and rhythmic expansions without losing the reference mask.
 
-# Recurring production structure
+### 06 — Trits, TritCons, TritNcons, TritAny, TritSum, Tritwise and PermuteTrits
+= Build signed contours, agreement masks and opposing movement rather than treat negative values as notes.
 
-## Cold open
-= 15–30 seconds.
-Start with sound. Then identify the one musical problem being investigated.
+### 07 — Difference, Antidifference, Cyclical Difference, Bounce, Modulo, Signs and HardThreshold
+= Separate a melodic contour from its absolute pitch field.
 
-## Laboratory
-= 3–8 minutes.
-Make the input legible. Define mathematical vocabulary by pointing at data or the grid. Change one parameter at a time. Save the baseline.
+### 08 — DeBruijn and Convolution: Local Contexts and Circular Gestures
+= Build comprehensive short-context sequences and contrast two meanings of convolution.
 
-## Listening desk
-= 5–12 minutes.
-Alternate A and B at the same loudness. Let at least two cycles play without narration if short, or a complete long cycle. Describe a specific audible difference. Keep one take, reject another, and explain why. If the result is poor, show one useful repair.
+### 09 — Polynomial P(x), Permute Blocks (π) and Hierarchical Permute (H / CDBHP)
+= Reorder time positions or entire motifs at controlled scales.
 
-## Development
-= 3–10 minutes.
-Give the pattern a musical role in a growing arrangement. Add a second element, or remove one that obscures the relationship. End with a coherent fragment.
+### 10 — Cycle Generator (σ), Permutation Power (σᵏ) and Hierarchical Coordinates
+= Can different permutations share an invariant?
+
+### 11 — OrbitApply, SwappedOrbitApply and Permutation Orbit
+= Use successive powers as a phrase family and a route through a palette.
+
+## Part II — Rhythm Navigator (8 episodes)
+
+### 12 — Rhythm Navigator: Binary, Octal, Hex, Enumeration and Stochastic Sampling
+= Explore a search space while preserving temporal interpretation.
+
+### 13 — Canonical Contour, Shadow Contour, Isomorphism, Agglutination and Rhythm Relations
+= Distinguish onset geometry, its contour and its equivalence classes.
+
+### 14 — Maximally Even (Euclidean), ROP (2/3), Odd-Interval Oddity and No Antipodal Pairs
+= Use interval constraints to get alternatives to a regular four-on-the-floor groove.
+
+### 15 — Interval Vector, Erdős-deep, Winograd-deep, Low Entropy, No-Gap, Relatively Flat, Reflection-symmetric and Primitive
+= Compare distance geometry rather than ranking rhythms by complexity.
+
+### 16 — Duple-partitioned, Walsh-Hadamard, Metrical Alignment Conflict and Shared Missing Beat
+= Use metrical hierarchy and fixed origin to investigate syncopation.
+
+### 17 — Pulsations, XOR Circular Convolution and Rhythm Scaling
+= Generate grooves from blocks and rhythmic impulses rather than random hits.
+
+### 18 — Rhythm Matrix Generator, Sequence Columns, Adjacent Pair Unions and Combined Drum Sequence
+= Compose interdependent polyphonic grooves over time.
+
+### 19 — Rhythm-Driven Sequence Generator, Circular Composition, Symmetry Layer and Powered Rhythm
+= Derive melodic or modulation contours from a rhythm's durations.
+
+## Part III — KComplexExplorer (5 episodes)
+
+### 20 — KComplexExplorer: PCS12, Forte Numbers, Interval Vectors and Z-Relations
+= Choose a harmonic vocabulary by sound and set structure.
+
+### 21 — K-Complex, Subsets, Supersets, Intersection, Union and Difference
+= Navigate related harmonic objects within a chosen upper-bound field.
+
+### 22 — Polynomial Scale Lab, Distinct Prefix and Full Permutation
+= Generate upper-bound collections with arithmetic modulo twelve.
+
+### 23 — Sentiment Tracking, TensorFlow Sentiment Prediction and Ternary Defuzzification
+= Let preference guide search without replacing the composer.
+
+### 24 — Constrained Pitch-Class Matrix, Hamming Distance, Stiffness, Stasis and Polychord Bitmask
+= Generate a single harmonic source for chords, bass, arpeggios and variations.
+
+## Part IV — GateRunner (6 episodes)
+
+### 25 — GateRunner: Melodic Encoding, Drum Velocity Masks, Polymeter and Track Phase
+= Translate harmonic and rhythmic material into a playable multi-track instrument.
+
+### 26 — Track Activation (B), Bitwise Or, Product and Mixed Radix Arrangement Patterns
+= Make arrangement structure a sequence of instrument subsets.
+
+### 27 — Time Warp, Custom T Expressions, Warp Chunks, Grid Quantize and Track Phase
+= Alter microtiming while preserving pattern duration.
+
+### 28 — Phrases, Conditional Alternatives, Articulation, Ties, Slides and Step Locks
+= Introduce phrase-scale variation without losing deterministic structure.
+
+### 29 — Partial Bank, Additive Synthesis, Virtual Analog, AM/RM and Multidimensional Wavetable
+= Build a family of timbres using mathematical spectra.
+
+### 30 — Automation, Vector LFOs, Waveshaper, Tanh Drive, Sidechain Compressor and Dub Returns
+= Compose motion on several timescales and preserve the clarity of the mix.
+
+## Part V — Integrated composition (1 episode)
+
+### 31 — Integrated Composition: Pitch-Class Matrix × Rhythm Matrix × Permutation Orbit × Activation (B)
+= Bring all four applications into a coherent original piece, with preserved sources.
+
+# Recurring production format
+
+## Sound first
+Open on a short audible A/B or excerpt captured at the end; identify a concrete question. Avoid a long branded intro.
+
+## Representation and experiment
+Introduce terms through a tiny example with visible input, operation and output. Distinguish absolute pitch classes, relative pitch indices, bitmask values, time positions, packed rhythm digits and lanes. Show exact mechanics and an expected result. For stochastic searches, capture actual settings and output. Don't recite every line of code.
+
+## Musical use
+Make the difference audible with compatible timing, gain, mapping and synth. Keep other parameters fixed first; then use the transformation in a real arrangement. Save both a useful version and an instructive rejection. No unverified claims about subjective quality, audience size or generated income.
 
 ## Logbook
-= 1–2 minutes.
-Save the patch or exact input/output, preset, version, tuning, and notes. The description links to the free tools and any example the creator chooses to release. Publish nothing until it has been reviewed. Credit samples, synthesis, compositional assistance and any AI participation accurately.
+Save the exact source and transformation, concrete Forte set, tuning, timing, presets, matrices, routes, and rendered example. Each video can leave one reusable asset or recipe. Chapters and credits should reflect the actual recording and any AI participation. Publish only reviewed material. A later curated example pack or workshop could offer a tangible product if there is genuine interest; it is not an obligation.
 
-# Visual and editorial language
+# Production workflow
 
-Use a stable, readable screen layout; emphasize the selected index or note with the mouse, not a flurry of overlays. Show formulas only when they explain a sound the viewer has already heard. Place voice and desktop audio on separate recording tracks if available. Check levels and system notifications in a short test recording. Prefer a clean hard cut to an elaborate introduction. The viewer should be able to tell when the sound came from the original, a variation, a different synth, or an arrangement.
+Use readable desktop capture, separate narration and app audio where available, and a short test record. Crop distracting private tabs and disable notifications. Capture one chapter at a time. Use actual deployed versions or tested local builds; do not promise unsupported interoperation. Keep settings small enough for a responsive live demonstration. Start with one clean instrument; add orchestration and effects only when their purpose is clear.
 
-# The larger purpose
+# Season conclusion
 
-The result is a coherent public record of a method, and a small collection of useful musical materials: patches, sequences, editable projects, pieces and documented decisions. If people use the tools and ask for more, the series could become the basis for a curated pattern collection, workshop or downloadable examples with optional support. Avoid promises about audience size or earnings.
+The final integrated composition is the proof of the process. It begins with a chosen global harmonic field and traceable pitch-class matrix, a carefully selected rhythm matrix and shared timing. Sequence Operator supplies permutations, selectors, and logical combinations. GateRunner makes the arrangement, sound and temporal development audible. The master WAV, preset, exact matrices, patches and optional MIDI become the documentation. Listen to export, check timing and preserve the editable project before calling it finished.
 
-# Season two possibilities
-= Candidates only, to be selected after listening and viewer feedback.
-Permutation group actions on entire chord matrices; polynomial maps with repetition versus permutations; time warping and rhythmic predicates; evolving pitch-class intersections with KComplexExplorer and Stochastic Conductor; NSeqArpKeys as a DAW instrument-control workflow; alternative temperaments and mapping integer patterns into non-12-tone spaces (verify each tool's tuning capability); spectral generations and mathematical audio-reactive visualizations.
-
-> END OF SERIES EXPOSÉ <
+> END OF EXPOSÉ <

@@ -1,0 +1,80 @@
+Title: Composing with Mathematics — Rhythm-Driven Sequence Generator, Circular Composition, Symmetry Layer and Powered Rhythm
+Credit: Season One / Episode 19
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 19 — Rhythm-Driven Sequence Generator, Circular Composition, Symmetry Layer and Powered Rhythm
+= Derive melodic or modulation contours from a rhythm's durations.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play one rhythm with a fixed pitch and the same attacks carrying a generated bounded contour.
+
+The rhythmic relationship stays recognizable.
+
+NARRATOR
+A rhythm also contains a sequence of durations. I can use those durations as a basis for another kind of musical material.
+
+> RHYTHM-DRIVEN SEQUENCE GENERATOR, CIRCULAR COMPOSITION, SYMMETRY LAYER AND POWERED RHYTHM <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Select binary 1010 1000, 8 pulses, onsets0,2,4, circular composition [2,2,4].
+
+Repeat count3 -> 9 IOIs total duration24.
+
+Sequence Generator shows segmentation, symmetry layer, factor layer, differences and bounced positions.
+
+Set min0,max5,maxAmplitude2,repeatCount3 for GateRunner pitch mapping; sampled choices vary.
+
+Explain how IOIs constrain phrasing, factors/symmetry propose integer differences, walking reflects into bounds, differences reconstruct bounded positions.
+
+Powered Rhythm places signed 2^abs(position) at original attacks; zeros fill off slots.
+
+For nonnegative positions 0,2,1 on the 8-pulse seed, illustrative output 1 0 4 0 2 0 0 0; position0 means power 1, not rest.
+
+Negative positions produce negative masks and must be remapped before GateRunner.
+
+NARRATOR
+The generator uses the composition, segmentation and layers to build a bounded walk. The powered-rhythm output embeds values precisely at the original onsets.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    MCP generate_rhythm_sequence {mode:"binary",pattern:"1010 1000",denominator:4,min:0,max:5,maxAmplitude:2,repeatCount:3}
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Copy Powered Rhythm for nonnegative setup, paste into GateRunner matching subdivision grid (binary denominator 4), choose 7-35.11.
+
+Compare same onset pattern with held root and then the rhythm-driven pitch walk.
+
+Use Positions as indices into a chord palette through Apply, or normalized automation values rather than note masks.
+
+Repeat generator with tighter amplitude and audition; preserve one result to reproduce it rather than claim deterministic randomness.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+If the contour becomes too erratic, I can reduce the range or amplitude. I want something that still sounds like a phrase, not just a successful calculation.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save source rhythm, repeat count, generated differences, positions and powered rhythm, mapping and pitch set.
+
+Note if the generated contours are too monotonous or chaotic and how bounds or amplitude help.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 19 <

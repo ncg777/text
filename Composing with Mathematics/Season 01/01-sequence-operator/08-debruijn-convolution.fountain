@@ -1,0 +1,75 @@
+Title: Composing with Mathematics — DeBruijn and Convolution: Local Contexts and Circular Gestures
+Credit: Season One / Episode 08
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 08 — DeBruijn and Convolution: Local Contexts and Circular Gestures
+= Build comprehensive short-context sequences and contrast two meanings of convolution.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Listen to a binary De Bruijn cycle translated into two articulation states; compare transitions against a repeated alternating loop.
+
+NARRATOR
+I want to hear every possible short context using a small alphabet. A De Bruijn cycle gives me a compact, precisely defined way to do that.
+
+> DEBRUIJN AND CONVOLUTION: LOCAL CONTEXTS AND CIRCULAR GESTURES <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Use Recycle, DeBruijn, x=2,y=3: 0 0 0 1 0 1 1 1.
+
+Every length-3 binary word appears exactly once cyclically, including wrap: 000,001,010,101,011,111,110,100.
+
+Try k=3,n=2 (length9); map symbols to three chord or articulation values via Apply.
+
+Complexity grows k^n.
+
+Separately Sequence Operator Convolution accumulates operation outputs by (i+j+k) modulo x length with ordinary addition. x=1 2 3,y=4 5, Add -> 13 12 14.
+
+This is not the XOR circular convolution in Rhythm Navigator.
+
+NARRATOR
+Every possible three-symbol binary word occurs once around this cycle. I can assign those two symbols to musical states instead of treating them as pitches by default.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "2" -y "3" -c Recycle -o DeBruijn
+    node dist-tools/cli.js combine -x "1 2 3" -y "4 5" -c Convolution -o Add
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Try DeBruijn(3,2) as a nine-event timbral palette: choose soft, medium, bright; set the three variants to equal loudness.
+
+Use Apply into an array of pitch masks for a melodic comparison; avoid equating symbol 0 with rest automatically.
+
+For convolution as delay-like gesture use carrier 1 0 0 0 and impulse 1 0 1 0 with Multiply; sums produce 1 0 1 0.
+
+Then try denser carrier and listen after scaling to safe ranges; numeric sum can cause carries if interpreted as masks.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Circular convolution offers another kind of systematic combination. Here the tool accumulates operation results; later we'll compare a genuinely binary XOR version.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save alphabet mapping, order, and which cyclic windows were explored.
+
+Compare coverage with bounded local variety; coverage is not a guarantee of musical quality.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 08 <

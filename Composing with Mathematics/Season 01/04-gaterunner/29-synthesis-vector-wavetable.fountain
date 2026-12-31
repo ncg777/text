@@ -1,0 +1,80 @@
+Title: Composing with Mathematics — Partial Bank, Additive Synthesis, Virtual Analog, AM/RM and Multidimensional Wavetable
+Credit: Season One / Episode 29
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 29 — Partial Bank, Additive Synthesis, Virtual Analog, AM/RM and Multidimensional Wavetable
+= Build a family of timbres using mathematical spectra.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Audition the same chord mask and pitch field through an additive texture and virtual analog voice, matched in perceived level.
+
+NARRATOR
+We have used mathematical patterns to organize what plays. We can also use patterns to organize the sound itself, especially its spectrum and motion.
+
+> PARTIAL BANK, ADDITIVE SYNTHESIS, VIRTUAL ANALOG, AM/RM AND MULTIDIMENSIONAL WAVETABLE <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Open Generator.
+
+Additive Partial Bank and waveform/sequence/binary sources give numerical spectral structure; try small partial counts and compare harmonic vs stretched/inharmonic settings.
+
+Show preset names present (Round bass, Slow beating pad, Prime chimes, Binary haze); not all engines share same internal parameters.
+
+Compare plain virtual analog with two-operator FM or modal/plucked sound on identical MIDI events. AM/RM combine Engine A carrier and Engine B modulator; set B-frequency ratio and depth gradually.
+
+Zero depth/single engine baseline.
+
+For vector wavetable store two distinct configs on one axis, preview interpolation; add second axis only if clear difference.
+
+Distinguish spectral morphing from pitch change and phrase permutation.
+
+Mention Resonant noise, Vocal choir, Granular sampler and velocity samples as separate generator families; use own sample or built-in synthesis, no third-party audio needed.
+
+NARRATOR
+The same sequence of numbers might select notes or define a set of partial amplitudes, depending on the mapping. Today I want to hear that difference.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    GateRunner Help: Synth engines & signal flow, Partial sources & spectrum, Partial Bank, Virtual analog, Multidimensional wavetable.
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Give bass a stable fundamental, pad a slow-beating spectral motion and arp a defined transient.
+
+Compare one partial-source sequence as a harmonic amplitude profile to same integer sequence as note masks: different units.
+
+If using signed values, map into valid amplitudes/settings rather than copy negative pitch masks.
+
+Use one vector gesture, then compare AM and RM at same rate/depth.
+
+Listen for a distinctive timbral contrast without overpowering harmony.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll build a small sound family from contrasting registers and envelopes. If the timbre obscures the original pattern, I'll simplify it.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save patches, engine selections, partial profiles, axis endpoints, ratio/depth and dry before/after.
+
+Record gain-matched comparisons and note if live prep required.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 29 <

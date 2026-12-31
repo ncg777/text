@@ -1,0 +1,77 @@
+Title: Composing with Mathematics — Triangular, SwappedTriangular, Mixed Radix and Apply
+Credit: Season One / Episode 03
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 03 — Triangular, SwappedTriangular, Mixed Radix and Apply
+= Can combinatorial enumeration become a controllable progression?
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Show six possible masks from two binary choices and one ternary choice, then a triangular variation from a small palette.
+
+Listen to the catalogue as arpeggiation, not a random stream.
+
+NARRATOR
+I don't want an arbitrary collection of chords. I want a small set of choices that I can navigate. Some combiners let me explore the space systematically.
+
+> TRIANGULAR, SWAPPEDTRIANGULAR, MIXED RADIX AND APPLY <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Use Triangular with x=1 2 4, y=8 16 32, Or: pairs j≤i; 9 10 18 12 20 36.
+
+SwappedTriangular scans y outer and i≤j: 9 17 18 33 34 36.
+
+Mixed Radix x=2 3, y=1 4, Multiply: digits first coordinate fastest, weighted sum 0 1 4 5 8 9.
+
+Use positive nonzero radices, product of lengths grows quickly; zero radix is unsafe.
+
+Apply x=1 2 4 8, y=0 2 2 3 1, X -> 1 4 4 8 2.
+
+Negative and out-of-range selectors wrap for lookup; operation still gets original index.
+
+NARRATOR
+An enumeration is a palette. It may be useful to hear all its possibilities once, but I still have to decide what order the music needs.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "2 3" -y "1 4" -c "Mixed Radix" -o Multiply
+    node dist-tools/cli.js combine -x "1 2 4 8" -y "0 2 2 3 1" -c Apply -o X
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Map Mixed Radix outputs onto arrangements: two binary choices controlling bass/pad, third choice for timbre or another dimension via small palette.
+
+Do not directly use arbitrary ordinal codes as pitch masks without deciding what each means.
+
+With Apply make a deliberately repeated-note motif.
+
+Hear a triangular collection gradually admit higher-register material.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+The indices and actual material can remain separate. I can change the palette without having to redesign the route.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save an explicit palette and selector, not just a flat result; keep the order of nested loops documented.
+
+Revisit activation masks in episode 24.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 03 <

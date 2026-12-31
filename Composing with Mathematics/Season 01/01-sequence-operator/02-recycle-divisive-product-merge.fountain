@@ -1,0 +1,82 @@
+Title: Composing with Mathematics — Recycle, Divisive, Product, SwappedProduct, Merge and Append
+Credit: Season One / Episode 02
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 02 — Recycle, Divisive, Product, SwappedProduct, Merge and Append
+= What changes when two streams share a clock, or take turns?
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Start with mask motif 1 2 4 and an accompaniment mask 8 16.
+
+Play their aligned and interleaved versions.
+
+Compare lengths and where the same pitch is repeated.
+
+NARRATOR
+I have two short streams. I could stretch one, cycle both, or consider every possible pairing. These produce different musical forms even if the operation is the same.
+
+> RECYCLE, DIVISIVE, PRODUCT, SWAPPEDPRODUCT, MERGE AND APPEND <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Use x=1 2 4, y=8 16, operation Or.
+
+Recycle cycles each sequence independently over LCM=6: 9 18 12 17 10 20.
+
+Divisive stretches each source element to its equal share of six slots: 9 9 10 18 20 20.
+
+Product nests x outer, y inner: 9 17 10 18 12 20; SwappedProduct y outer: 9 10 12 17 18 20.
+
+Merge is a dedicated node with no operation, alternates x/y through the common cycle: 1 8 2 16 4 8 1 16 2 8 4 16.
+
+Append gives 1 2 4 8 16.
+
+Diagram the pairing rule before playback.
+
+NARRATOR
+The operation tells me what to do with a pair. The combiner tells me which pairs exist and in what order. That's a powerful distinction.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "1 2 4" -y "8 16" -c Recycle -o Or
+    node dist-tools/cli.js combine -x "1 2 4" -y "8 16" -c Divisive -o Or
+    node dist-tools/cli.js merge -x "1 2 4" -y "8 16"
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Keep a lower drone fixed and play candidate streams at identical step duration.
+
+Then compare rescaled phrase lengths separately: Recycle feels like periodic collisions; Divisive can hold a harmonic region while another changes; Product is a catalogue of pairings; Merge makes two voices answer each other in one line.
+
+These are hypotheses to listen for, not claims of perceived result.
+
+Try alternating sparse chord masks rather than raw notes.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll keep two versions that I can use later: one with a common periodic clock, and one where the two parts answer each other.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save one complementary pairing and one interleaved sequence; write down lengths and clocks.
+
+Prefer smaller examples before multiplying long streams.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 02 <

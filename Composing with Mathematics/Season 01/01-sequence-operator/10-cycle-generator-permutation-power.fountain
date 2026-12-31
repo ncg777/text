@@ -1,0 +1,92 @@
+Title: Composing with Mathematics — Cycle Generator (σ), Permutation Power (σᵏ) and Hierarchical Coordinates
+Credit: Season One / Episode 10
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 10 — Cycle Generator (σ), Permutation Power (σᵏ) and Hierarchical Coordinates
+= Can different permutations share an invariant?
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play two first-power patterns and then their identical third-power pattern.
+
+Use the same M and synth from episode 01.
+
+Explain the reason only after the comparison.
+
+NARRATOR
+These two permutations sound different at first, yet they reach the same third-power ordering. That's a relationship I can exploit in a composition.
+
+> CYCLE GENERATOR (Σ), PERMUTATION POWER (Σᵏ) AND HIERARCHICAL COORDINATES <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Define full cycle and permutation order. A disjoint 2-cycle and 3-cycle plus fixed point on six positions has order six but is not a full cycle.
+
+Cycle Generator supports full cycles size 1–256.
+
+Open Edit cycle, size 12, digits 42 7 3; lock order 2 and 4 and advance order 12 to 4.
+
+Maps p=4 7 8 6 9 1 11 10 5 2 3 0, q=8 6 7 4 9 2 11 10 5 0 1 3.
+
+Both cubes 2 3 1 0 8 10 4 6 7 5 11 9.
+
+The 12-cycle count 11!=39,916,800; radices 10395,120,32.
+
+Add Power Branch with exponent 3; inspect powers 3,6,9,12.
+
+Negative exponent generates inverse.
+
+Index/rank is not the ordinary Lehmer encoding.
+
+NARRATOR
+The generator enumerates full cycles. Its hierarchy lets me retain a lower-order structure while changing finer coordinates, rather than searching millions of maps blindly.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js cycle --size 12 --digits "42 7 3"
+    node dist-tools/cli.js cycle --size 12 --digits "42 7 4"
+    node dist-tools/cli.js permutation-power --permutation "4 7 8 6 9 1 11 10 5 2 3 0" --exponent 3
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Permute M using p and q and paste the two outputs in GateRunner.
+
+Apply shared cube to M -> 4 2 0 1 32 0 0 16 0 8 2 4.
+
+Listen to changes in onset and pitch ordering.
+
+Hold the reference mapping, tempo, timbre and gate constant.
+
+Compare a series of map powers as bars; the distinct maps agree every third power.
+
+Repeated values can obscure order.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+The agreement at certain powers gives me an anchor. Now I want to hear the full succession of those powers instead of only one snapshot.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save the two ranks/coordinates, the common power branch, exact maps and the two chosen patterns.
+
+Document the source read convention.
+
+The next episode makes the entire orbit a sequence.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 10 <

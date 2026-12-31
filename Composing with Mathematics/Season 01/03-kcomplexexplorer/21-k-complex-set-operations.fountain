@@ -1,0 +1,79 @@
+Title: Composing with Mathematics — K-Complex, Subsets, Supersets, Intersection, Union and Difference
+Credit: Season One / Episode 21
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 21 — K-Complex, Subsets, Supersets, Intersection, Union and Difference
+= Navigate related harmonic objects within a chosen upper-bound field.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Audition a small chord then a related larger collection that contains it, and a contrasting collection with fewer shared notes.
+
+Demonstrate shared pitch classes by highlighting them.
+
+NARRATOR
+I rarely want to treat every chord as a completely unrelated object. If I keep a larger collection in mind, I can navigate among the smaller ones inside it.
+
+> K-COMPLEX, SUBSETS, SUPERSETS, INTERSECTION, UNION AND DIFFERENCE <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Set the Explorer upper bound to 7-35.11, then select a smaller concrete set (e.g. {0,4,7} obtained by Identify).
+
+Explore subsets/supersets, cardinality and search; containment refers to actual pitch-class masks, not matching Forte class names.
+
+Use set operations on {0,4,7} and {2,4,9}: intersection {4}; union {0,2,4,7,9}; A\B={0,7}.
+
+For an explicit abstract Forte K-complex distinguish historical formal set-class criteria from the app's concrete subset/superset navigation; do not claim the app implements a separate Kh relation.
+
+Use transpose and rotate/inspect to choose concrete instances; preserve common pitch classes when moving fields.
+
+In adjacent harmonic states use intersection as a measurable common-tone criterion, but actual sustained voice requires same registered MIDI pitch and gate or tie.
+
+NARRATOR
+Intersection tells me what pitch classes two sets share. Union tells me their combined field. Neither tells me which actual voice is held over a transition.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist/cli.js subsets 7-35.11
+    node dist/cli.js supersets 3-11A --within 7-35.11 (use actual selected concrete identifier)
+    node dist/cli.js intersection 7-35 7-34
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Select a contained pair, use the smaller one as bass/arp source and the superset as pad palette.
+
+In GateRunner project compact indices via ProjectBits onto mask of smaller subset under same upper bound.
+
+Keep register and articulation controlled.
+
+Compare overlap-based transition with an intentionally contrasting one; show shared pitch class separately from actual voice leading.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll build a short route among related sets and listen to whether the transitions feel meaningful. That becomes a candidate harmonic source.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+node dist/cli.js identify 0,4,7
+node dist/cli.js subsets 7-35.11
+node dist/cli.js supersets 3-11A --within 7-35.11 (replace 3-11A with the concrete identifier returned by Identify)
+node dist/cli.js intersection 7-35 7-34
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 21 <

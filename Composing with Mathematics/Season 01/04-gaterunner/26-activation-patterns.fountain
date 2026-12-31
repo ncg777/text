@@ -1,0 +1,79 @@
+Title: Composing with Mathematics — Track Activation (B), Bitwise Or, Product and Mixed Radix Arrangement Patterns
+Credit: Season One / Episode 26
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 26 — Track Activation (B), Bitwise Or, Product and Mixed Radix Arrangement Patterns
+= Make arrangement structure a sequence of instrument subsets.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play a quiet two-track opening followed by a rhythm entrance and a full section; show the B strip when instruments become inactive.
+
+NARRATOR
+A piece is more than the sum of its patterns. I want parts to arrive, leave and return over a longer period of time.
+
+> TRACK ACTIVATION (B), BITWISE OR, PRODUCT AND MIXED RADIX ARRANGEMENT PATTERNS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+B is a sequence of nonnegative bitmasks splitting the full longest-track loop into N equal time chunks.
+
+Bit0 first track, bit1 second; 0 no new attacks, gates clip at first inactive boundary, tails can remain.
+
+For five tracks bass pad arp rhythm accent, B=3 11 31 3 => bass+pad; add rhythm; all; return.
+
+Reordering changes masks.
+
+To generate alternative allowed ensembles use Recycle/Or: base 3 and layer toggles 0 8 28 0 -> 3 11 31 3.
+
+Mixed Radix x=2 2 2,y=4 8 16,Multiply -> 0 4 8 12 16 20 24 28; OR with3 yields all eight optional-layer combinations.
+
+Treat catalogue as source, not arrangement; select an order with pauses and a meaningful arc.
+
+Use Product/Or to combine material across sections; use Xor only if deliberately toggling shared layers.
+
+NARRATOR
+B is another bitmask sequence, but the positions now refer to tracks. I can use the same operators to construct possible groups of instruments.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js combine -x "3" -y "0 8 28 0" -c Recycle -o Or
+    node dist-tools/cli.js combine -x "2 2 2" -y "4 8 16" -c "Mixed Radix" -o Multiply
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Make all tracks 48 bars at96 BPM. 12-step loops denom3 repeat48, 144-step orbits repeat4; for drum matrix with other subdivision clock ensure same musical duration. B four chunks of12 bars=30s.
+
+Compare static full mask31 with B arc, then try 3 7 15 31 3 0 in separate copy (now six chunks, not twelve-bar sections).
+
+Keep transitions on planned boundaries; test tails and ties.
+
+Use B with phrases independently; do not assume B selects phrase.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+It is tempting to leave everything playing, especially when the patterns are interesting. I'll compare that with a more spacious version and decide where the layers matter.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save original layer order, B mask list and decoded active sets with measured timeline.
+
+Choose one restrained arrangement and one denser alternative; no fixed need for climax.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 26 <

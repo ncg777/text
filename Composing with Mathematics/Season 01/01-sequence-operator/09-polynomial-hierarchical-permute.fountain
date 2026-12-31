@@ -1,0 +1,75 @@
+Title: Composing with Mathematics — Polynomial P(x), Permute Blocks (π) and Hierarchical Permute (H / CDBHP)
+Credit: Season One / Episode 09
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 09 — Polynomial P(x), Permute Blocks (π) and Hierarchical Permute (H / CDBHP)
+= Reorder time positions or entire motifs at controlled scales.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Compare eight unique index labels before and after a polynomial map; hear the effect with a musical row instead of a number grid.
+
+NARRATOR
+Instead of changing the notes one by one, I can change the order in which the sequencer reads them. I can also choose the scale of the blocks that move.
+
+> POLYNOMIAL P(X), PERMUTE BLOCKS (Π) AND HIERARCHICAL PERMUTE (H / CDBHP) <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Sequence Operator Polynomial samples at (d*x³+a*x²+b*x+c) mod n. x=0..7 with a=1,b=1,c=0 gives 0 2 6 4 4 6 2 0: not permutation (repeats and omissions).
+
+Cubic x³ mod5 gives 0 1 3 2 4, a permutation.
+
+Permute Blocks reads out[i]=in[p[i]] for equal length; longer inputs split into blocks.
+
+Show 1 2 3 4 5 6, p=2 0 1 -> 5 6 1 2 3 4.
+
+Hierarchical Permute (CDBHP) example c=1 2 1,p=2 0 1 on 0..15 -> 0 2 4 6 8 10 12 14 1 3 5 7 9 11 13 15.
+
+Use actual node labels; reverse/rotate are further simple transformations.
+
+NARRATOR
+A polynomial map can repeat and omit positions. A permutation cannot. That difference can be musically valuable: one preserves the inventory, the other changes it.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    node dist-tools/cli.js polynomial -s "0 1 2 3 4 5 6 7" -a 1 -b 1 -c 0
+    node dist-tools/cli.js hierarchical-permute -s "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15" -c "1 2 1" -p "2 0 1"
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Represent a passage as equal four-step cells.
+
+Compare permuting individual steps (changes gesture) versus whole cells (preserves intra-cell shape).
+
+Use the same chord palette and rhythm and compare the nonbijective polynomial against the permutation.
+
+Save each family as subprogram with named Input, Output and Display when helpful.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll use whole motifs when I want to retain their internal shape, and small steps when I deliberately want to rearrange the contour.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Keep exact source length, p and inverse convention. A map of order n is distinct from the sound's period if values repeat.
+
+Next, generate permutations with a predetermined group structure.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 09 <

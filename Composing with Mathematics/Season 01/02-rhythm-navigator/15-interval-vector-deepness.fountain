@@ -1,0 +1,85 @@
+Title: Composing with Mathematics — Interval Vector, Erdős-deep, Winograd-deep, Low Entropy, No-Gap, Relatively Flat, Reflection-symmetric and Primitive
+Credit: Season One / Episode 15
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 15 — Interval Vector, Erdős-deep, Winograd-deep, Low Entropy, No-Gap, Relatively Flat, Reflection-symmetric and Primitive
+= Compare distance geometry rather than ranking rhythms by complexity.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play two rhythms with equal hit count but different pair-distance multiplicities.
+
+Display an interval-vector histogram after the comparison.
+
+NARRATOR
+An interval vector counts how many pairs lie at each distance around the circle. That gives me information I don't get simply by counting the attacks.
+
+> INTERVAL VECTOR, ERDŐS-DEEP, WINOGRAD-DEEP, LOW ENTROPY, NO-GAP, RELATIVELY FLAT, REFLECTION-SYMMETRIC AND PRIMITIVE <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Compute unordered shortest circular distances for onsets 0,1,3 of length8 -> [1,1,1,0].
+
+No-Gap means contiguous positive interval-vector bins, not contiguous attacks.
+
+Erdős-deep requires positive counts exactly 1..k−1 each once; Winograd-deep all bins distinct including zeros.
+
+For 0,1,2 on L=5 vector [2,1] passes both; for L=8 vector [2,1,0,0] passes Erdős but not Winograd (repeated zero).
+
+Low Entropy compares Shannon entropy of circular IOIs with implementation's length-dependent log bound; inspect actual pass.
+
+Relatively Flat requires No-Gap and positive bin counts near implementation's mean triangularNumber(k)/n with tolerance 0.5 mean.
+
+Use nontrivial cardinalities; vacuous cases do not make useful groove.
+
+Compare with another candidate using Rhythm Navigator details.
+
+Explore Reflection-symmetric and Primitive as additional filters (axes may fall between pulses; no nontrivial rotational invariance).
+
+NARRATOR
+Deepness, entropy, flatness, symmetry and periodicity are different properties. I can look for a particular structure instead of lumping them into one notion of complexity.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    npx rhythm-navigator enumerate --mode binary --numerator 2 --denominator 4 --predicates erdosDeep --max-results 10
+    npx rhythm-navigator enumerate --mode binary --numerator 2 --denominator 4 --predicates winogradDeep --max-results 10
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Generate an 8- or 16-pulse library, hold onset count constant, compare candidates matching one predicate with those matching two.
+
+Use a dry rim.
+
+Look for regularity vs distance distribution rather than promise deepness sounds better.
+
+Apply rejected candidate as a counterexample.
+
+In KComplexExplorer later compare pitch interval vectors; same mathematical idea, different domain.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I want a few contrasting patterns to keep. I'm not assuming a deep rhythm will necessarily be the best one.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Record each rhythm, interval vector, IOIs, predicate trace and listening result.
+
+Keep a primitive candidate for a longer groove and a repeated one for anchor.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 15 <

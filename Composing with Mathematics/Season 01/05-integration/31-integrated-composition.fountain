@@ -1,0 +1,90 @@
+Title: Composing with Mathematics — Integrated Composition: Pitch-Class Matrix × Rhythm Matrix × Permutation Orbit × Activation (B)
+Credit: Season One / Episode 31
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 31 — Integrated Composition: Pitch-Class Matrix × Rhythm Matrix × Permutation Orbit × Activation (B)
+= Bring all four applications into a coherent original piece, with preserved sources.
+
+[[Recording target 35–45 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–01:00)
+
+.SCREEN — SOUND FIRST
+
+Open with a final excerpt recorded after the experiment.
+
+Briefly show KComplexExplorer, Rhythm Navigator, Sequence Operator and GateRunner at each layer.
+
+NARRATOR
+We began with numerical representations and built a way of navigating rhythm, harmony, sequence transformations and sound. Now I want to bring those decisions into one piece.
+
+> INTEGRATED COMPOSITION: PITCH-CLASS MATRIX × RHYTHM MATRIX × PERMUTATION ORBIT × ACTIVATION (B) <
+
+## Mathematical laboratory (01:00–14:00)
+
+.SCREEN — WORKING INTERFACE
+
+Choose one global concrete pitch-class collection and one attractive KComplexExplorer 2×4/3×4 matrix, save original.
+
+Export rows and its Polychord Bitmask columns.
+
+Choose a Rhythm Navigator 3×4 matrix, row=instrument, column=segment; match column durations with harmonic route or explicitly align at common cycle.
+
+Use Sequence Operator Cycle Generator/OrbitApply to choose a related sequence of columns (valid maps on actual column count; don't apply 12-map directly to4 columns).
+
+Keep shared source, exact route, check new rhythm adjacency constraints after reordering.
+
+For a common larger example use 12 sections as 3 repeats of four columns, where whole-column routes can be chosen explicitly; calculate alignment and recheck.
+
+Use ProjectBits to select legal melodic subsets, Apply to map ordinal contours, bitwise Or for ensembles, avoid Add carries.
+
+Preserve bass, chord, arp and percussion roles from same matrices; no need to use every operator simultaneously.
+
+NARRATOR
+I will preserve a single source matrix for harmony and another for rhythm. The routes and variations can change, but I want to be able to trace where each part comes from.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    Use the individual chapter recipes; GateRunner Export Preset, Download WAV, Download MIDI. CLI: yarn cli --format wav --output sketch.wav --preset preset.json
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (14:00–30:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Build GateRunner arrangement at decided BPM; a fallback known sketch is 96 BPM,48 bars, denominator3 melodic 144 slots/12bars repeated4, rhythm row chains fit same time.
+
+Order tracks bass pad arp rhythm accent; B=3 11 31 3 or revise based on chosen tracks.
+
+Add phrase alternatives, Time Warp only on selected voice, gradual automation across a whole phrase, distinct sound roles.
+
+Listen through all sections, retain one variant, reject one for a musical reason, and restore baseline if necessary.
+
+Check harmonic register and rhythm masking, clipping, tails.
+
+If final piece needs more time, document rather than artificially compress the workflow.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll export the sound and the editable source. The result is not only a piece of music; it's a documented experiment that I or another musician can develop further.
+
+## Logbook (30:00–40:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Export original WAV, editable GateRunner preset/portable samples, Sequence Operator patch/CLI data, exact PCS matrix and selected model outputs, rhythm project/matrix with lane/grid settings, optional MIDI and rendered stems if needed.
+
+Re-import preset into disposable state and verify, listen to exported audio.
+
+Produce video with chapters measured after recording, credits for tools and any algorithmic/AI assistance, optional links to original examples with rights checked.
+
+Do not claim an audition or sale before actual review.
+
+Invite viewers to try one experiment, not promise revenue.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 31 <

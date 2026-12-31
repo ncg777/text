@@ -1,0 +1,83 @@
+Title: Composing with Mathematics — Duple-partitioned, Walsh-Hadamard, Metrical Alignment Conflict and Shared Missing Beat
+Credit: Season One / Episode 16
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 16 — Duple-partitioned, Walsh-Hadamard, Metrical Alignment Conflict and Shared Missing Beat
+= Use metrical hierarchy and fixed origin to investigate syncopation.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play 10010010 and 10101010 over a clear pulse, then 11110000 and 11100100.
+
+The second pair is deliberately phase-sensitive.
+
+NARRATOR
+The familiar strong and weak positions of a beat give us a hierarchy. Can a rhythm pull attention in different directions at different levels of that hierarchy?
+
+> DUPLE-PARTITIONED, WALSH-HADAMARD, METRICAL ALIGNMENT CONFLICT AND SHARED MISSING BEAT <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Duple-partitioned tests circular IOI sequence forward or reversed: interval may increase only when sum of preceding intervals is a power of two.
+
+Show running sum and explain not a generic hierarchy detector.
+
+Both metricalConflict and sharedOmission require power-of-two cycle length >=4 pulses.
+
+Metrical Conflict: no rotation maximizes both level-1 and level-2 onbeatness; unnormalized natural Walsh-Hadamard h1*h2*h3<0.
+
+Ties not counted, rotation invariant.
+
+Tresillo passes, 10101010 fails.
+
+Shared Missing Beat: some b divisible by 4 is empty while cyclic b−1,b−2 are onsets. 11110000 passes at b=4, 11100100 fails.
+
+Rotate first rhythm by one, observe actual pass or fail; fixed metrical origin is distinct from contour settings.
+
+Compute signed Walsh coefficients from a small 8-element vector with dot products, avoiding confusion between sequency/natural order.
+
+NARRATOR
+The Walsh-Hadamard transform gives us one way to characterize the relationships among subdivisions. The two predicates here describe different structures, and fixed origin matters for shared omission.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    npx rhythm-navigator enumerate --mode binary --numerator 8 --denominator 1 --predicates metricalConflict
+    npx rhythm-navigator enumerate --mode binary --numerator 8 --denominator 1 --predicates sharedOmission
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Use the same rim patch and anchor at b=0 mod4; do not randomize phase.
+
+Compare predicate cases in dry stereo at same level, then move against the pulse.
+
+Distinguish measured onset structure from subjective syncopation: predicates are not validated perceptual scores.
+
+Combine GUI OR(metricalConflict, sharedOmission) AND primitive; use explain trace to inspect why a candidate passes.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+I'll listen with the pulse present and without it. The formula can describe the onset geometry; it can't decide what every listener will hear.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save origin, rotation, Walsh convention, onset set and predicate labels.
+
+Record whether the actual musical effect fits the intended groove.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 16 <

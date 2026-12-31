@@ -1,0 +1,81 @@
+Title: Composing with Mathematics — Maximally Even (Euclidean), ROP (2/3), Odd-Interval Oddity and No Antipodal Pairs
+Credit: Season One / Episode 14
+Author: Working script for Nicolas Couture-Grenier
+Draft date: December 31, 2026
+
+# Episode 14 — Maximally Even (Euclidean), ROP (2/3), Odd-Interval Oddity and No Antipodal Pairs
+= Use interval constraints to get alternatives to a regular four-on-the-floor groove.
+
+[[Recording target 18–25 minutes. These are rehearsal instructions and suggested narration, not a transcript or a claim that the musical experiment has been performed. Capture the cold open from a real audition after the session. Read the workshop reference. Use actual versions and observed results; retain rejected variants. Pause speech during comparison. The screen is the camera; no face cam is required.]]
+
+## Cold open (00:00–00:30)
+
+.SCREEN — SOUND FIRST
+
+Play tresillo 10010010 against a steady reference pulse, then 10101010.
+
+Count density but listen to displacement.
+
+NARRATOR
+There are many ways to distribute the same number of hits. Today I want to explore a few predicates that describe their spacing.
+
+> MAXIMALLY EVEN (EUCLIDEAN), ROP (2/3), ODD-INTERVAL ODDITY AND NO ANTIPODAL PAIRS <
+
+## Mathematical laboratory (00:30–08:00)
+
+.SCREEN — WORKING INTERFACE
+
+Maximally Even checks all consecutive spans of circular IOIs, not only adjacent gap equality: gaps [2,2,3,3] fail while [2,3,2,3] pass for length10.
+
+For 10010010, IOIs[3,3,2] are maximally even and ROP(2/3): even length, all IOIs 2 or 3 and no contiguous half-arc of sum L/2.
+
+No antipodal pairs also passes (no pair distance4); Odd-interval oddity fails because of 2.
+
+For odd-interval oddity try length8 onsets 0,3 (gaps3,5) both odd and no half-arc.
+
+On odd length no antipode by definition; ROP/odd-interval require even length and >=2 attacks.
+
+Use GUI to combine these through nested AND/OR; CLI filters are AND.
+
+Restrict onset count to avoid trivial examples.
+
+NARRATOR
+The maximally even condition is stronger than simply requiring two possible gap sizes. ROP and oddity also impose restrictions on those gaps and their half-arcs.
+
+.SCREEN — REPRODUCIBLE RECIPE
+
+    npx rhythm-navigator enumerate --mode binary --numerator 2 --denominator 4 --predicates maximallyEven --max-results 10
+    npx rhythm-navigator enumerate --mode binary --numerator 2 --denominator 4 --predicates rop23,no-antipodes --max-results 10
+
+[[Show the relevant command or control and its result. If using a stochastic generator, record the actual output, bounds and seed if available. No need to read commands aloud. See WORKSHOP-REFERENCE.md for tool links and additional fixtures.]]
+
+## Musical use case (08:00–20:00)
+
+.SCREEN — A/B LISTENING AND DEVELOPMENT
+
+Place Euclidean rhythm on rim and a no-antipodes candidate on hat.
+
+Compare same density when possible; use fixed kick as reference, then remove it.
+
+Explore ROP and oddity candidates with same meter.
+
+Select one measure that offers space, and one with interesting pickup.
+
+Show why mathematically maximally even is not the same as grid-regular, and avoid calling any predicate an aesthetic score.
+
+Hold the unchanged example long enough for the listener to recognize it. Label the changed version. Stop talking for at least two passes of a short pattern, or one complete long cycle. Keep the gain comparable. Point out one actual difference, one limitation, and the choice made. If the result is weak, show a small adjustment rather than pretend it worked.
+
+NARRATOR
+Listen to the rhythm against an anchor. What matters is whether the pattern provides the type of motion I want, not the number of filters it passes.
+
+## Logbook (20:00–25:00)
+
+.SCREEN — SESSION NOTES AND EXPORT
+
+Save three accepted patterns and one rejected with explanation; note exact length and onsets.
+
+Preserve phase when layering.
+
+Write one sentence about the outcome in your own words. Keep exact inputs and versions with the editable source. Capture a short comparison for the next episode's cold open; check audio before saving.
+
+> END OF EPISODE 14 <
