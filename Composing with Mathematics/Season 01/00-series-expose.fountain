@@ -37,7 +37,7 @@ The mathematics supplies constraints, relationships, and a search space. It does
 ### 04 — Bitwise And, Or, Xor, Xnor, Nand, Nor and Implication
 = Use Boolean algebra to control chord density, drum coincidences and arrangement.
 
-### 05 — ProjectBits, ShiftBits, ExpandBits, ExpandBitsFill and PermuteBits, CantorIntervalBinaryNumber
+### 05 — ProjectBits, ShiftBits, ExpandBits, ExpandBitsFill and PermuteBits
 = Design restricted chord subsets and rhythmic expansions without losing the reference mask.
 
 ### 06 — Trits, TritCons, TritNcons, TritAny, TritSum, Tritwise and PermuteTrits
